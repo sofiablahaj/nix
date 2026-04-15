@@ -99,10 +99,5 @@
     enable = true;
   };
 
-  home.file.".ssh/id_ed25519" = {
-    source = ./secrets/ssh/id_ed25519;
-    mode = "0600";
-  };
-
   home.stateVersion = "25.11"; # dont change
 }
