@@ -8,6 +8,8 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ../../system/amd.nix
+      ../../system/thermals.nix
     ];
 
   # Bootloader.
@@ -36,7 +38,7 @@
   networking.useNetworkd = true;
   services.resolved.enable = true;
   systemd.network.enable = true;
-  
+
   networking.wireless.iwd.enable = true;
   networking.wireless.iwd.settings = {
     Network = {
@@ -47,9 +49,6 @@
       AutoConnect = true;
     };
   };
-
-  services.auto-cpufreq.enable = true;
-  services.thermald.enable = true;
 
   environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
 

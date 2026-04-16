@@ -22,7 +22,8 @@
 
     nix-output-monitor
     nixfmt-tree
-    nixfmt-rfc-style
+    nixfmt
+    nil
 
     btop
     fd
@@ -35,7 +36,7 @@
     settings.user.name = "sofiablahaj";
     settings.user.email = "sofiablahaj@proton.me";
   };
-  
+
   programs.foot = {
     enable = true;
     settings = {
