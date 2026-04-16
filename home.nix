@@ -2,8 +2,7 @@
 
 {
   imports = [
-  #   inputs.dms.homeModules.dank-material-shell
-    inputs.noctalia.homeModules.default
+    (import ./desktop/sway.nix {inherit config pkgs;})
   ];
 
   home.username = "sofia";
@@ -22,39 +21,9 @@
     nix-output-monitor
     btop
     fd
-    autotiling-rs
-    satty
     keepassxc
     inputs.helium.packages.${system}.default
-    inputs.noctalia.packages.${system}.default
   ];
-
-  wayland.windowManager.sway = {
-    enable = true;
-    wrapperFeatures.gtk = true;
-    package = pkgs.swayfx;
-    checkConfig = false;
-    config = {
-      modifier = "Mod4";
-      input = {
-        "type:touchpad" = {
-          dwt = "disabled";
-	  tap = "enabled";
-	  natural_scroll = "enabled";
-	  middle_emulation = "enabled";
-	};
-      };
-      bars = [];
-      startup = [
-        { command = "noctalia-shell"; }
-        { command = "autotiling-rs"; }
-      ];
-    };
-  };
-
-  programs.noctalia-shell = {
-    enable = true;
-  };
 
   programs.git = {
     enable = true;
@@ -71,31 +40,12 @@
     };
   };
 
-  # programs.dank-material-shell = {
-  #   enable = true;
-  #   enableSystemMonitoring = true;
-  #   dgop.package = inputs.dgop.packages.${pkgs.system}.default;
-  # };
-
   programs.fish.shellAliases = {
     n = "nom";
     s = "eza";
     h = "nvim";
     nr = "sudo nixos-rebuild switch";
   };
-
-  xdg.portal.enable = true;
-  xdg.portal.extraPortals = [
-    pkgs.xdg-desktop-portal-wlr
-    pkgs.xdg-desktop-portal-gtk
-  ];
-  #xdg.portal.config = {
-  #  common = {
-  #    default = [
-  #      "gtk"
-  #    ];
-  #  };
-  #};
 
   programs.ssh = {
     enable = true;
