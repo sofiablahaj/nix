@@ -23,9 +23,12 @@
     btop
     fd
     autotiling-rs
+    satty
     inputs.helium.packages.${system}.default
     inputs.noctalia.packages.${system}.default
   ];
+
+  home-manager.backupFileExtension = "hm~";
 
   wayland.windowManager.sway = {
     enable = true;
