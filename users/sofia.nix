@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./desktop/sway.nix
+    ../desktop/sway.nix
   ];
 
   home.username = "sofia";
@@ -18,6 +18,7 @@
     eza
     fzf
     aria2
+    zed-editor
 
     nix-output-monitor
     nixfmt-tree
@@ -31,8 +32,8 @@
 
   programs.git = {
     enable = true;
-    userName = "sofiablahaj";
-    userEmail = "sofiablahaj@proton.me";
+    settings.user.name = "sofiablahaj";
+    settings.user.email = "sofiablahaj@proton.me";
   };
   
   programs.foot = {

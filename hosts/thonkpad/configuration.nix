@@ -29,6 +29,8 @@
 
   hardware.bluetooth.enable = true;
 
+  programs.fish.enable = true;
+
   # Enable networking
   networking.networkmanager.enable = false; # FUCK NETWORKMANAGER
   networking.useNetworkd = true;
@@ -45,6 +47,9 @@
       AutoConnect = true;
     };
   };
+
+  services.auto-cpufreq.enable = true;
+  services.thermald.enable = true;
 
   environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
 

@@ -18,9 +18,14 @@
       url = "github:noctalia-dev/noctalia-shell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    auto-cpufreq = {
+      url = "github:Zamanhuseyinli/auto-cpufreq-rust";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = inputs@{ nixpkgs, home-manager, ... }: {
+  outputs = inputs@{ nixpkgs, home-manager, auto-cpufreq, ... }: {
     inherit (nixpkgs) lib;
     nixosConfigurations = {
 
@@ -29,6 +34,8 @@
         modules = [
           ./hosts/thonkpad/configuration.nix
 	  ./system/users.nix
+
+	  auto-cpufreq.nixosModules.default
 
 	  home-manager.nixosModules.home-manager
 	  {
