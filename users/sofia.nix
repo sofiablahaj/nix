@@ -2,7 +2,7 @@
 
 {
   imports = [
-    (import ./desktop/sway.nix {inherit config pkgs;})
+    ./desktop/sway.nix
   ];
 
   home.username = "sofia";
@@ -18,11 +18,15 @@
     eza
     fzf
     aria2
+
     nix-output-monitor
+    nixfmt-tree
+    nixfmt-rfc-style
+
     btop
     fd
     keepassxc
-    inputs.helium.packages.${system}.default
+    inputs.helium.packages.${stdenv.hostPlatform.system}.default
   ];
 
   programs.git = {

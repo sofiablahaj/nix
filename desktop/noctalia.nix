@@ -6,7 +6,7 @@
   ];
 
   home.packages = with pkgs; [
-    inputs.noctalia.packages.${system}.default
+    inputs.noctalia.packages.${stdenv.hostPlatform.system}.default
   ];
 
   programs.noctalia-shell.enable = true;

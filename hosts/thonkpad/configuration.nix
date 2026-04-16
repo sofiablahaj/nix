@@ -75,14 +75,6 @@
     variant = "";
   };
 
-  # Define a user account. Don't forget to set a password with ‘passwd’.
-  users.users.sofia = {
-    isNormalUser = true;
-    description = "Sofia";
-    extraGroups = [ "wheel" "input" "kvm" "libvirt" ];
-    packages = with pkgs; [];
-  };
-
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 

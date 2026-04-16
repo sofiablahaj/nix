@@ -2,7 +2,7 @@
 
 {
   imports = [
-    (import ./noctalia.nix {inherit config pkgs;})
+    ./noctalia.nix
   ];
 
   home.packages = with pkgs; [
@@ -45,4 +45,4 @@
       ];
     };
   };
-
+}
