@@ -5,7 +5,7 @@
     ./hardware-configuration.nix
     ./packages.nix # Machine-specific system-level packages
 
-    ../../modules/system/boot/sysd-boot.nix
+    ../../modules/system/boot/limine.nix
     ../../modules/system/kernel/linux.nix
     ../../modules/system/amd.nix
 
