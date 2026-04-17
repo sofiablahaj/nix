@@ -8,11 +8,11 @@
   imports = [
     ./hardware-configuration.nix
     ./packages.nix # Machine-specific packages
-    ../../system/amd.nix
-    ../../system/thermals.nix # Laptop performance management
-    ../../system/networking.nix
-    ../../system/fonts.nix
-    ../../system/global-packages.nix # System-level packages for all machines
+    ../../modules/amd.nix
+    ../../modules/thermals.nix # Laptop performance management
+    ../../modules/networking.nix
+    ../../modules/fonts.nix
+    ../../modules/global-packages.nix # System-level packages for all machines
   ];
 
   # Bootloader.

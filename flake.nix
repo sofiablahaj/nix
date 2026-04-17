@@ -25,28 +25,35 @@
     };
   };
 
-  outputs = inputs@{ nixpkgs, home-manager, auto-cpufreq, ... }: {
-    inherit (nixpkgs) lib;
-    nixosConfigurations = {
+  outputs =
+    inputs@{
+      nixpkgs,
+      home-manager,
+      auto-cpufreq,
+      ...
+    }:
+    {
+      inherit (nixpkgs) lib;
+      nixosConfigurations = {
 
-      thonkpad = nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs; };
-        modules = [
-          ./hosts/thonkpad/configuration.nix
-	  ./system/users.nix
+        thonkpad = nixpkgs.lib.nixosSystem {
+          specialArgs = { inherit inputs; };
+          modules = [
+            ./hosts/thonkpad/configuration.nix
+            ./modules/users.nix
 
-	  auto-cpufreq.nixosModules.default
+            auto-cpufreq.nixosModules.default
 
-	  home-manager.nixosModules.home-manager
-	  {
-	    home-manager.useGlobalPkgs = true;
-	    home-manager.useUserPackages = true;
-	    home-manager.extraSpecialArgs = { inherit inputs; };
+            home-manager.nixosModules.home-manager
+            {
+              home-manager.useGlobalPkgs = true;
+              home-manager.useUserPackages = true;
+              home-manager.extraSpecialArgs = { inherit inputs; };
 
-	    home-manager.users.sofia = import ./users/sofia.nix;
-	  }
-        ];
+              home-manager.users.sofia = import ./users/sofia.nix;
+            }
+          ];
+        };
       };
     };
-  };
 }

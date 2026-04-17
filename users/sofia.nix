@@ -1,4 +1,9 @@
-{ config, pkgs, inputs, ... }:
+{
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
 
 {
   imports = [
@@ -24,6 +29,7 @@
     nixfmt-tree
     nixfmt
     nil
+    nixd
 
     btop
     fd
