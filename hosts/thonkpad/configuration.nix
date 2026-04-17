@@ -70,9 +70,6 @@
     LC_TIME = "en_US.UTF-8";
   };
 
-  #programs.mango.enable = true;
-  #programs.sway.enable = true;
-
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
@@ -89,7 +86,7 @@
     settings = {
       default_session = {
         command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd sway";
-	user = "greeter";
+	      user = "greeter";
       };
     };
   };
@@ -99,8 +96,6 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nix.package = pkgs.lixPackageSets.stable.lix;
   environment.systemPackages = with pkgs; [
-  #  vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-  #  wget
     git
     neovim
     fish
@@ -120,6 +115,7 @@
   ];
 
   environment.variables.EDITOR = "nvim";
+  environment.variables.NIXOS_OZONE_WL = "1";
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

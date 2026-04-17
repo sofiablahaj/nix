@@ -33,16 +33,29 @@
       input = {
         "type:touchpad" = {
           dwt = "disabled";
-	  tap = "enabled";
-	  natural_scroll = "enabled";
-	  middle_emulation = "enabled";
-	};
+          tap = "enabled";
+          natural_scroll = "enabled";
+          middle_emulation = "enabled";
+	      };
       };
+
+      output = {
+        "eDP-1" = {
+          resolution = "1920x1200";
+          scale = "1.25";
+        };
+      };
+
       bars = [];
+
       startup = [
         { command = "noctalia-shell"; }
         { command = "autotiling-rs"; }
       ];
+
+      gaps = {
+        inner = 12;
+      };
     };
   };
 }
