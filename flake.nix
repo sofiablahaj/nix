@@ -23,6 +23,10 @@
       url = "github:Zamanhuseyinli/auto-cpufreq-rust";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nixos-hardware.url = "github:NixOS/nixos-hardware/master";
+
+    #nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
   };
 
   outputs =
@@ -30,6 +34,7 @@
       nixpkgs,
       home-manager,
       auto-cpufreq,
+      nixos-hardware,
       ...
     }:
     {
@@ -40,7 +45,9 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/thonkpad/configuration.nix
-            ./modules/users.nix
+            ./users/users.nix
+
+            nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
 
             auto-cpufreq.nixosModules.default
 
@@ -52,6 +59,16 @@
 
               home-manager.users.sofia = import ./users/sofia.nix;
             }
+
+            # (
+            #   { nix-cachyos-kernel, ... }:
+            #   {
+            #     nixpkgs.overlays = [
+            #       nix-cachyos-kernel.overlays.pinned
+            #     ];
+            #   }
+            # )
+
           ];
         };
       };

@@ -16,6 +16,4 @@
     "kvm-amd"
     "msr"
   ];
-
-  services.upower.enable = true;
 }

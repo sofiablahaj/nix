@@ -7,7 +7,9 @@
 
 {
   imports = [
-    ../desktop/sway.nix
+    ../modules/desktop/sway.nix
+    ../modules/apps/helium.nix
+    ../modules/apps/ollama.nix
   ];
 
   home.username = "sofia";
@@ -24,6 +26,7 @@
     fzf
     aria2
     zed-editor
+    ollama-rocm
 
     nix-output-monitor
     nixfmt-tree
@@ -34,22 +37,12 @@
     btop
     fd
     keepassxc
-    inputs.helium.packages.${stdenv.hostPlatform.system}.default
   ];
 
   programs.git = {
     enable = true;
     settings.user.name = "sofiablahaj";
     settings.user.email = "sofiablahaj@proton.me";
-  };
-
-  programs.foot = {
-    enable = true;
-    settings = {
-      main = {
-        font = "AdwaitaMono Nerd Font:size=12";
-      };
-    };
   };
 
   programs.fish.shellAliases = {
