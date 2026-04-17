@@ -17,7 +17,7 @@ validate_config:
   stage: validate
   script:
     # 1. Install git (needed for Flakes to interact with the repo)
-    - nix-env -iA nixpkgs.git
+    #- nix-env -iA nixpkgs.git
     
     # 2. Enable Flakes
     - mkdir -p ~/.config/nix
