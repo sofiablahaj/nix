@@ -1,4 +1,9 @@
-{ config, pkgs, inputs, ... }:
+{
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
 
 {
   imports = [
@@ -6,7 +11,13 @@
   ];
 
   home.packages = with pkgs; [
+    # Sway utilities
     autotiling-rs
+    fuzzel
+
+    # Screenshotting
+    grim
+    slurp
     satty
   ];
 
@@ -36,7 +47,7 @@
           tap = "enabled";
           natural_scroll = "enabled";
           middle_emulation = "enabled";
-	      };
+        };
       };
 
       output = {
@@ -46,7 +57,15 @@
         };
       };
 
-      bars = [];
+      #keybindings = let
+      #  modifier = "Mod4";
+      #  in {
+      #    "${modifier}+Return" = "exec foot";
+      #    "${modifier}+d" = "exec fuzzel";
+      #    "Print" = "exec grim";
+      #  };
+
+      bars = [ ];
 
       startup = [
         { command = "noctalia-shell"; }

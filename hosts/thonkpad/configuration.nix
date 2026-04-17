@@ -5,12 +5,15 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-      ../../system/amd.nix
-      ../../system/thermals.nix
-    ];
+  imports = [
+    ./hardware-configuration.nix
+    ./packages.nix # Machine-specific packages
+    ../../system/amd.nix
+    ../../system/thermals.nix # Laptop performance management
+    ../../system/networking.nix
+    ../../system/fonts.nix
+    ../../system/global-packages.nix # System-level packages for all machines
+  ];
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
@@ -33,24 +36,10 @@
 
   programs.fish.enable = true;
 
-  # Enable networking
-  networking.networkmanager.enable = false; # FUCK NETWORKMANAGER
-  networking.useNetworkd = true;
-  services.resolved.enable = true;
-  systemd.network.enable = true;
-
-  networking.wireless.iwd.enable = true;
-  networking.wireless.iwd.settings = {
-    Network = {
-      EnableIPv6 = true;
-      RoutePriorityOffset = 300;
-    };
-    Settings = {
-      AutoConnect = true;
-    };
-  };
-
-  environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
+  environment.pathsToLink = [
+    "/share/applications"
+    "/share/xdg-desktop-portal"
+  ];
 
   # Set your time zone.
   time.timeZone = "America/Denver";
@@ -86,33 +75,18 @@
     settings = {
       default_session = {
         command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd sway";
-	      user = "greeter";
+        user = "greeter";
       };
     };
   };
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
   nix.package = pkgs.lixPackageSets.stable.lix;
-  environment.systemPackages = with pkgs; [
-    git
-    neovim
-    fish
-    bat
-    zellij
-    swayfx
-    grim
-    slurp
-  ];
-
-  fonts.packages = with pkgs; [
-    noto-fonts
-    noto-fonts-cjk-sans
-    noto-fonts-color-emoji
-    adwaita-fonts
-    nerd-fonts.adwaita-mono
-  ];
 
   environment.variables.EDITOR = "nvim";
   environment.variables.NIXOS_OZONE_WL = "1";
