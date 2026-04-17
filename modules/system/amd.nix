@@ -3,17 +3,19 @@
 {
   hardware.cpu.amd.updateMicrocode = true;
 
-  boot.kernelParams = [ "amd_pstate=active" ];
+  hardware.amdgpu.opencl.enable = true;
 
-  boot.initrd.availableKernelModules = [
-    "nvme"
-    "xhci_pci"
-    "ahci"
-    "usbhid"
-    "sd_mod"
-  ];
-  boot.kernelModules = [
-    "kvm-amd"
-    "msr"
-  ];
+  # boot.kernelParams = [ "amd_pstate=active" ];
+
+  # boot.initrd.availableKernelModules = [
+  #   "nvme"
+  #   "xhci_pci"
+  #   "ahci"
+  #   "usbhid"
+  #   "sd_mod"
+  # ];
+  # boot.kernelModules = [
+  #   "kvm-amd"
+  #   "msr"
+  # ];
 }

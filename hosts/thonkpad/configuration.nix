@@ -7,6 +7,7 @@
 
     ../../modules/system/boot/sysd-boot.nix
     ../../modules/system/kernel/linux.nix
+    ../../modules/system/amd.nix
 
     ../../modules/desktop/tuigreet.nix
     ../../modules/system/essential.nix # Miscellaneous configs
@@ -16,7 +17,8 @@
     ../../modules/system/fonts.nix
     ../../modules/system/global-packages.nix # System-level packages for all machines
 
-    ../../modules/apps/davinci.nix
+    # Secrets (Disable this if you are using my config on another system!)
+    #/home/sofia/.nix-secrets/secrets.nix
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.
