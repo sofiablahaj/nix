@@ -21,8 +21,8 @@
     ../../modules/system/fonts.nix
     ../../modules/system/global-packages.nix # System-level packages for all machines
 
-    # Secrets (Disable this if you are using my config on another system!)
-    #/home/sofia/.nix-secrets/secrets.nix
+    # Gaming
+    ../../modules/apps.steam.nix
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.

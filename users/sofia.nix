@@ -26,6 +26,7 @@
     fzf
     aria2
     zed-editor
+    localsend
     ollama-rocm
 
     nix-output-monitor
