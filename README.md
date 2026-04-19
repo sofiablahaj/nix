@@ -1,6 +1,6 @@
 # My NixOS config
 The NixOS configuration that I use on all of my devices, using Flakes and Home Manager
-## Laptop
+### Laptop
 ```
 Host: ThinkPad X13 Gen 4 Magnesium
 Kernel: Linux-cachyos-lto-zen4
@@ -11,10 +11,10 @@ Terminal: foot
 CPU: AMD Ryzen 7 PRO 7840U x86_64 (16) @ 3.30 GHz
 GPU: AMD Radeon 780M Graphics [Integrated]
 Memory: 32.00 GiB
-Disk (/): 952.87 GiB - btrfs
+Disk (/): 952.87 GiB
 Bootloader: Limine (Secure boot enabled)
 ```
-## Desktop PC
+### Desktop PC
 ```
 (not installed yet)
 ```

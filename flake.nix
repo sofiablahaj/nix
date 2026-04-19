@@ -5,7 +5,6 @@
     extra-substituters = [
       "https://noctalia.cachix.org"
       "https://cache.garnix.io"
-      "https://attic.xuyh0120.win"
       "https://attic.xuyh0120.win/lantian"
       "https://cache.puppygirls.net/main"
     ];
@@ -43,6 +42,8 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
+
+    nixcord.url = "github:FlameFlag/nixcord";
   };
 
   outputs =
