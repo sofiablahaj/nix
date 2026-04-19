@@ -12,6 +12,7 @@
   # Authentication
   security.polkit.enable = true;
   services.gnome.gnome-keyring.enable = true;
+  security.sudo.package = pkgs.sudo-rs;
 
   # Environment
   environment.variables.EDITOR = "nvim";

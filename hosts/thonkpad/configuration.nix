@@ -8,7 +8,7 @@
 
     # Core system
     ../../modules/system/boot/limine.nix
-    ../../modules/system/kernel/linux.nix
+    ../../modules/system/kernel/cachyos-rcu-lazy.nix
     ../../modules/system/amd.nix
 
     # Desktop environment
@@ -22,7 +22,7 @@
     ../../modules/system/global-packages.nix # System-level packages for all machines
 
     # Gaming
-    ../../modules/apps.steam.nix
+    ../../modules/apps/steam.nix
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.

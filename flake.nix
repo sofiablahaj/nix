@@ -1,5 +1,21 @@
 {
-  description = "A simple NixOwOs flake";
+  description = "NixOS top-level flake";
+
+  nixConfig = {
+    extra-substituters = [
+      "https://noctalia.cachix.org"
+      "https://cache.garnix.io"
+      "https://attic.xuyh0120.win"
+      "https://attic.xuyh0120.win/lantian"
+      "https://cache.puppygirls.net/main"
+    ];
+    extra-trusted-public-keys = [
+      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+      "lantian:EeAUQ+W+6r7EtwnmYjeVwx5kOGEBpjlBfPlzGlTNvHc="
+      "cache.garnix.io:CTFPyKSLcx5RMJKfLo5EEPUObbA78b0YQ2DTCJXqr9g="
+      "main:OiT7TySueZMWxt1dpP7/SVwyhOwWu4L11tm1QhT2Qd8="
+    ];
+  };
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -26,7 +42,7 @@
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
-    #nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
+    nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
   };
 
   outputs =
@@ -35,6 +51,7 @@
       home-manager,
       auto-cpufreq,
       nixos-hardware,
+      nix-cachyos-kernel,
       ...
     }:
     {
@@ -60,14 +77,14 @@
               home-manager.users.sofia = import ./users/sofia.nix;
             }
 
-            # (
-            #   { nix-cachyos-kernel, ... }:
-            #   {
-            #     nixpkgs.overlays = [
-            #       nix-cachyos-kernel.overlays.pinned
-            #     ];
-            #   }
-            # )
+            (
+              { inputs, ... }:
+              {
+                nixpkgs.overlays = [
+                  nix-cachyos-kernel.overlays.pinned
+                ];
+              }
+            )
 
           ];
         };

@@ -19,15 +19,27 @@
     hyfetch
     fastfetch
     macchina
+    tealdeer
     xz
+    unzip
     p7zip
     ripgrep
     eza
     fzf
+    jq
+    python3
     aria2
     zed-editor
     localsend
+    gpu-screen-recorder
+    gpu-screen-recorder-gtk
     ollama-rocm
+    mpv
+    video-trimmer
+    ffmpeg
+    gradia
+
+    prismlauncher
 
     nix-output-monitor
     nixfmt-tree
@@ -38,6 +50,12 @@
     btop
     fd
     keepassxc
+
+    kdePackages.dolphin
+
+    bluetui
+    yazi
+    impala
   ];
 
   programs.git = {
