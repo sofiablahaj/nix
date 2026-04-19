@@ -10,6 +10,7 @@
     ../modules/desktop/sway.nix
     ../modules/apps/helium.nix
     ../modules/apps/ollama.nix
+    ../modules/apps/discord.nix
   ];
 
   home.username = "sofia";

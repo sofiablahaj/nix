@@ -1,4 +1,5 @@
 {
+  # Unused file, for now
   description = "NixOS Top-level Config";
 
   inputs = {
