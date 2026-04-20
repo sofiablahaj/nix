@@ -17,6 +17,9 @@
         favoriteGifSearch.enable = true;
         gifPaste.enable = true;
         experiments.enable = true;
+        expressionCloner.enable = true;
+        noBlockedMessages.enable = true;
+        messageLogger.enable = true;
       };
     };
   };
