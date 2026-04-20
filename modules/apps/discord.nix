@@ -11,13 +11,12 @@
     quickCss = "/* css goes here */";
     config = {
       useQuickCss = true;
-      themeLinks = [
-        "https://raw.githubusercontent.com/link/to/some/theme.css"
-      ];
       frameless = true;
-
       plugins = {
-        hideAttachments.enable = true;
+        fakeNitro.enable = true;
+        favoriteGifSearch.enable = true;
+        gifPaste.enable = true;
+        experiments.enable = true;
       };
     };
   };
