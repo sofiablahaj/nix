@@ -1,3 +1,4 @@
+# Thinkpad laptop
 { ... }:
 
 {
@@ -12,7 +13,7 @@
     ../../modules/system/amd.nix
 
     # Desktop environment
-    ../../modules/desktop/tuigreet.nix
+    ../../modules/system/displaymgr/tuigreet.nix
     ../../modules/system/essential.nix # Miscellaneous configs
 
     # System utilities

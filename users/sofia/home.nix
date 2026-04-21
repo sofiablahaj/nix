@@ -7,10 +7,10 @@
 
 {
   imports = [
-    ../modules/desktop/sway.nix
-    ../modules/apps/helium.nix
-    ../modules/apps/ollama.nix
-    ../modules/apps/discord.nix
+    ../modules/home/desktop/sway.nix
+    ../modules/home/meta/gaming.nix
+    ../modules/home/meta/cli-packages.nix
+    ../modules/home/meta/gui-packages.nix
   ];
 
   home.username = "sofia";

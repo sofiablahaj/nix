@@ -3,6 +3,7 @@
 {
   imports = [
     ./locale/english.nix
+    ./lix.nix
   ];
 
   # Hardware
@@ -32,5 +33,4 @@
     "nix-command"
     "flakes"
   ];
-  nix.package = pkgs.lixPackageSets.stable.lix;
 }
