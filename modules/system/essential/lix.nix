@@ -12,4 +12,10 @@
   ];
 
   nix.package = pkgs.lixPackageSets.stable.lix;
+
+  nixpkgs.config.allowUnfree = true;
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
 }

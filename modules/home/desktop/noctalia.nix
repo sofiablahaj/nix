@@ -24,17 +24,16 @@
           enabled = true;
         })
         [
-          "alacritty"
+          "foot"
           "gtk"
           "qt"
           "kcolorscheme"
-          "niri"
+          "sway"
           "steam"
           "discord"
           "btop"
           "zed"
           "yazi"
-          "spicetify"
         ];
   };
 }

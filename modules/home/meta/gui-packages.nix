@@ -4,6 +4,7 @@
   imports = [
     ../apps/foot.nix
     ../apps/helium.nix
+    ../apps/zed.nix
   ];
 
   home.packages = with pkgs; [
@@ -16,7 +17,6 @@
 
     # Utilities
     keepassxc
-    zed-editor
     localsend
     kdePackages.dolphin
   ];

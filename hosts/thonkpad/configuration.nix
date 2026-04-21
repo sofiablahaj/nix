@@ -4,20 +4,21 @@
 {
   imports = [
     # Machine-specific configuration
-    ./hardware-configuration.nix
+    ./hardware.nix
     ./packages.nix # Machine-specific system-level packages
 
     # Core system
     ../../modules/system/boot/limine-secure.nix
-    ../../modules/system/kernel/cachyos-rcu-lazy.nix
-    ../../modules/system/amd.nix
+    ../../modules/system/kernel/amd/cachyos.nix
+    ../../modules/system/hardware/amd-cpu.nix
+    ../../modules/system/hardware/amd-gpu.nix
+    ../../modules/system/hardware/laptop.nix # thermald and rcu_lazy
 
     # Desktop environment
     ../../modules/system/displaymgr/tuigreet.nix
     ../../modules/system/essential.nix # Miscellaneous configs
 
     # System utilities
-    ../../modules/system/thermals.nix # Laptop performance management
     ../../modules/system/networking/iwd-sysd.nix
     ../../modules/system/fonts.nix
     ../../modules/system/global-packages.nix # System-level packages for all machines

@@ -1,8 +1,9 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   imports = [
-    ./locale/english.nix
+    ../locale/english.nix
+    ./performance.nix
     ./lix.nix
   ];
 
@@ -26,11 +27,4 @@
   # Miscellaneous
   programs.fish.enable = true;
   home-manager.backupFileExtension = "hm~";
-
-  # Nix package manager
-  nixpkgs.config.allowUnfree = true;
-  nix.settings.experimental-features = [
-    "nix-command"
-    "flakes"
-  ];
 }
