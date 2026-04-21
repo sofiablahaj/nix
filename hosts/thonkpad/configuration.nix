@@ -7,7 +7,7 @@
     ./packages.nix # Machine-specific system-level packages
 
     # Core system
-    ../../modules/system/boot/limine.nix
+    ../../modules/system/boot/limine-secure.nix
     ../../modules/system/kernel/cachyos-rcu-lazy.nix
     ../../modules/system/amd.nix
 
@@ -17,12 +17,9 @@
 
     # System utilities
     ../../modules/system/thermals.nix # Laptop performance management
-    ../../modules/system/networking.nix
+    ../../modules/system/networking/iwd-sysd.nix
     ../../modules/system/fonts.nix
     ../../modules/system/global-packages.nix # System-level packages for all machines
-
-    # Gaming
-    ../../modules/apps/steam.nix
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.

@@ -44,6 +44,8 @@
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
 
     nixcord.url = "github:FlameFlag/nixcord";
+
+    inputs.millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
   };
 
   outputs =
@@ -83,6 +85,7 @@
               {
                 nixpkgs.overlays = [
                   nix-cachyos-kernel.overlays.pinned
+                  inputs.millennium.overlays.default
                 ];
               }
             )

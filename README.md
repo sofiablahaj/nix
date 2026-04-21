@@ -22,5 +22,6 @@ Bootloader: Limine (Secure boot enabled)
 ## Performance
 
 - linux-cachyos-lto kernels
-- auto-cpufreq-rust, which is more well rounded than TLP or power-profiles-daemon
+- rcu_lazy option on laptop for increased battery life
+- auto-cpufreq, which is more well rounded than TLP or power-profiles-daemon
 - thermald on laptop

@@ -17,47 +17,7 @@
   home.homeDirectory = "/home/sofia";
 
   home.packages = with pkgs; [
-    hyfetch
-    fastfetch
-    macchina
-    tealdeer
-    xz
-    unzip
-    p7zip
-    ripgrep
-    eza
-    fzf
-    jq
-    python3
-    aria2
-    zed-editor
-    localsend
-    gpu-screen-recorder
-    gpu-screen-recorder-gtk
-    ollama-rocm
-    mpv
-    video-trimmer
-    ffmpeg
-    gradia
     telegram-desktop
-
-    prismlauncher
-
-    nix-output-monitor
-    nixfmt-tree
-    nixfmt
-    nil
-    nixd
-
-    btop
-    fd
-    keepassxc
-
-    kdePackages.dolphin
-
-    bluetui
-    yazi
-    impala
   ];
 
   programs.git = {
@@ -67,7 +27,6 @@
   };
 
   programs.fish.shellAliases = {
-    n = "nom";
     s = "eza";
     h = "nvim";
     nr = "sudo nixos-rebuild switch";

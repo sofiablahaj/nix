@@ -3,6 +3,7 @@
 {
   programs.steam = {
     enable = true;
+    package = pkgs.millennium-steam;
     protontricks.enable = true;
     extest.enable = true;
 

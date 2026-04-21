@@ -1,3 +1,4 @@
+# Mainly useful on laptops
 { pkgs, ... }:
 
 {
