@@ -39,6 +39,7 @@
     video-trimmer
     ffmpeg
     gradia
+    telegram-desktop
 
     prismlauncher
 

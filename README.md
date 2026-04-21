@@ -18,3 +18,9 @@ Bootloader: Limine (Secure boot enabled)
 ```
 (not installed yet)
 ```
+
+## Performance
+
+- linux-cachyos-lto kernels
+- auto-cpufreq-rust, which is more well rounded than TLP or power-profiles-daemon
+- thermald on laptop
