@@ -4,21 +4,19 @@
 {
   imports = [
     # Machine-specific configuration
-    ./hardware-configuration.nix
-    ./packages.nix # Machine-specific system-level packages
+    ./hardware.nix
 
     # Core system
     ../../modules/system/boot/limine.nix
-    ../../modules/system/kernel/linux.nix
 
-    # Desktop environment
-    ../../modules/desktop/tuigreet.nix
-    ../../modules/system/essential.nix # Miscellaneous configs
+    ../../modules/system/hardware/amd-cpu.nix
+    ../../modules/system/hardware/amd-gpu.nix
+
+    # Display manager
+    ../../modules/system/displaymgr/plasmalm.nix
 
     # System utilities
-    ../../modules/system/networking/iwd-sysd.nix
-    ../../modules/system/fonts.nix
-    ../../modules/system/global-packages.nix # System-level packages for all machines
+    ../../modules/system/essential/default.nix # Miscellaneous configs
   ];
 
   networking.hostName = "nixos"; # Define your hostname.

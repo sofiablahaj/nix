@@ -2,7 +2,8 @@
 
 {
   imports = [
-    ../apps/ollama.nix
+    ../cli/ollama.nix
+    ../cli/fish.nix
   ];
   home.packages = with pkgs; [
     # *fetch
@@ -26,6 +27,7 @@
     python3
     ffmpeg
     ollama-rocm
+    popsicle
 
     # Nix
     nix-output-monitor
@@ -33,6 +35,7 @@
     nixfmt
     nil
     nixd
+    devenv
 
     # TUIs
     bluetui

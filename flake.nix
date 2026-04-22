@@ -39,15 +39,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    plasma-manager = {
-      url = "github:nix-community/plasma-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.home-manager.follows = "home-manager";
-    };
-
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nixcord.url = "github:FlameFlag/nixcord";
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
   };
 
   outputs =
@@ -57,7 +52,6 @@
       auto-cpufreq,
       nixos-hardware,
       nix-cachyos-kernel,
-      plasma-manager,
       ...
     }:
     {
@@ -68,7 +62,6 @@
             ./hosts/thonkpad/configuration.nix
             ./users/users.nix
 
-            inputs.plasma-manager.homeModules.plasma-manager
             nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd # TODO modularise into thonkpad/configuration.nix
             auto-cpufreq.nixosModules.default
 

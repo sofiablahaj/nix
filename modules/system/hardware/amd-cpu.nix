@@ -1,6 +1,9 @@
 { ... }:
 
 {
+  imports = [
+    ../kernel/amd/cachyos.nix
+  ];
   hardware.cpu.amd.updateMicrocode = true;
 
   hardware.amdgpu.opencl.enable = true;

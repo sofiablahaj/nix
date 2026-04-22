@@ -2,7 +2,18 @@
   networking.networkmanager.enable = false;
   networking.useNetworkd = true;
   services.resolved.enable = true;
-  systemd.network.enable = true;
+  systemd.network = {
+    enable = true;
+    networks = {
+      "99-wireless-client-dhcp" = {
+        matchConfig.Name = "wlan0";
+        networkConfig = {
+          DHCP = "yes";
+          KeepConfiguration = true;
+        };
+      };
+    };
+  };
 
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";

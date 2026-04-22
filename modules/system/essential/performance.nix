@@ -3,11 +3,11 @@
 {
   services.auto-cpufreq.enable = true;
   services.ananicy = {
-    enabled = true;
-    package = "ananicy-cpp";
-    rulesProvider = "ananicy-cpp";
+    enable = true;
+    package = pkgs.ananicy-cpp;
+    rulesProvider = pkgs.ananicy-rules-cachyos;
   };
-  environment.systemPackages = [
-    pkgs.ananicy-rules-cachyos
-  ];
+  #environment.systemPackages = [
+  #  pkgs.ananicy-rules-cachyos
+  #];
 }

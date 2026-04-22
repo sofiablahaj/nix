@@ -4,22 +4,21 @@
 {
   imports = [
     # Machine-specific configuration
-    #./hardware-configuration.nix
+    ./hardware.nix
     ./packages.nix # Machine-specific system-level packages
 
     # Core system
     ../../modules/system/boot/limine-secure.nix
-    ../../modules/system/kernel/cachyos.nix
-    ../../modules/system/amd.nix
+    ../../modules/system/kernel/amd/cachyos.nix
 
-    # Desktop environment
-    ../../modules/system/desktop/displaymgr/plasmalm.nix
-    ../../modules/system/essential.nix # Miscellaneous configs
+    ../../modules/system/hardware/amd-cpu.nix
+    ../../modules/system/hardware/amd-gpu.nix
+
+    # Display manager
+    ../../modules/system/displaymgr/plasmalm.nix
 
     # System utilities
-    ../../modules/system/networking/iwd-sysd.nix
-    ../../modules/system/fonts.nix
-    ../../modules/system/global-packages.nix # System-level packages for all machines
+    ../../modules/system/essential/default.nix # Miscellaneous configs
   ];
 
   networking.hostName = "nixbox"; # Define your hostname.

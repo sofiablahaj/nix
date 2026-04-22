@@ -5,6 +5,8 @@
     ../apps/foot.nix
     ../apps/helium.nix
     ../apps/zed.nix
+    ../apps/thunar.nix
+    ../apps/discord.nix
   ];
 
   home.packages = with pkgs; [
@@ -14,10 +16,11 @@
     mpv
     video-trimmer
     gradia
+    kdePackages.kdenlive
+    yt-dlp
 
     # Utilities
     keepassxc
     localsend
-    kdePackages.dolphin
   ];
 }

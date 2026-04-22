@@ -1,40 +1,60 @@
 # My NixOS config
-The NixOS configuration that I use on all of my devices, using [Lix](https://lix.systems/), Flakes, and Home Manager
+The NixOS configuration that I use on all of my devices, using Impermanence, [Lix](https://lix.systems/), Flakes, and Home Manager
 
+# Advantages
 ## Performance
 This setup will substantially outperform a standard Linux configuration in heat efficiency, power efficiency, and performance, due to the following tweaks:
 - `linux-cachyos-lto` kernels
 - `auto-cpufreq-rust`, which is more effective and dynamic than TLP or power-profiles-daemon
 - `ananicy-cpp` for better process priority management
+
 Laptop-specific:
 - `thermald` enabled
 - Enabled `rcu_lazy` option of CachyOS kernels for increased battery life (at the cost of slightly lower performance)
 
-Even if you do not use NixOS I highly recommend these tweaks.
+## Security
+- Apparmor enabled
+- Secure boot enabled
+- Firewalld enabled
+- LUKS encryption with TPM auto-unlock (wip)
 
-## Using the config
+## Aesthetics
+Includes both a highly customised Swayfx + Noctalia config with visual effects comparable to hyprland, and a highly customised KDE Plasma config with better icon and widget themes*
+
+(*Theming and KDE support not finished yet)
+
+## Declarative and immutable
+- Fully impermanent root `/` (wip)
+- No hardcoded paths or other quirks requiring `--impure`
+- 0 state drift (even compared to Fedora Atomic Desktops which can still have drift in places like .config)
+
+# Using the config
 It is best to start with `hosts/generic` and go from there.
 
 - Copy the system's generated `hardware-configuration.nix` into `hosts/generic/hardware.nix`.
 
-- Replace `kernels/linux` with either `kernels/amd/cachyos` or `kernels/intel/cachyos` depending on your CPU
+- Add the modules for your CPU and GPU, or add `kernel/linux.nix` if you are in a VM
 
-- Import `laptop.nix` for battery and thermal regulation if you are on a laptop 
+- Import `laptop.nix` if you are on a laptop 
 
 - Switch from `boot/limine` to `boot/limine-secure` if you are on bare metal. (You will first need to enable Setup Mode in Secure Boot settings of your UEFI)
 
-- Add a desktop, currently the only options are KDE Plasma or Swayfx with Noctalia
+- Add a desktop environment, currently the only options are KDE Plasma or Swayfx with Noctalia
 
 - You can copy `users/sofia` but make sure to change it (and its contents) to your preferred username. You will also need to update `users.nix`
 
-### Hardware support
+## Hardware support
 
-NVIDIA GPUs are not supported, but should be relatively easy to get working using something like [nvidia.nix from koiyakiya](https://codeberg.org/koiya/nix/src/branch/main/modules/system/nvidia.nix).
+- AMD Ryzen CPUs: Supported and working
+- Intel CPUs: Supported, untested
+- AMD GPUs: Supported and working
+- NVIDIA GPUs: Might work, untested
+> Note that NVIDIA is generally terrible with compatibility and some included software like Waydroid will not work
+- Apple Silicon or other arm64 devices: Unsupported
+- Non-linux hosts such as nix-darwin: Unsupported
 
-Intel CPUs are not tested but should work fine.
-
-## My hardware
-### Laptop
+# My hardware
+## Laptop
 ```
 Host: ThinkPad X13 Gen 4 Magnesium
 Kernel: Linux-cachyos-lto-zen4
@@ -46,8 +66,15 @@ Memory: 32.00 GiB
 Disk (/): 952.87 GiB
 Bootloader: Limine (Secure boot enabled)
 ```
-### Desktop PC
+## Desktop PC
 ```
 (not installed yet)
 DE: KDE Plasma Wayland
 ```
+
+# Future plans
+- Use flake-parts and import-tree to create a Dendritic setup
+- Add GNOME support
+- Come up with OS name and make it into an ISO
+
+I learned Nix using this amazing guide: https://nixos-and-flakes.thiscute.world/nixos-with-flakes/

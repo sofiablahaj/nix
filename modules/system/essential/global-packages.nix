@@ -8,5 +8,6 @@
     fish
     bat
     zellij
+    autoPatchelfHook
   ];
 }

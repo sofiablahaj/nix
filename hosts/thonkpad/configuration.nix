@@ -10,18 +10,17 @@
     # Core system
     ../../modules/system/boot/limine-secure.nix
     ../../modules/system/kernel/amd/cachyos.nix
+
     ../../modules/system/hardware/amd-cpu.nix
     ../../modules/system/hardware/amd-gpu.nix
     ../../modules/system/hardware/laptop.nix # thermald and rcu_lazy
 
-    # Desktop environment
+    # Display manager
     ../../modules/system/displaymgr/tuigreet.nix
-    ../../modules/system/essential.nix # Miscellaneous configs
 
     # System utilities
-    ../../modules/system/networking/iwd-sysd.nix
-    ../../modules/system/fonts.nix
-    ../../modules/system/global-packages.nix # System-level packages for all machines
+    ../../modules/system/essential/default.nix # Miscellaneous configs
+    ../../modules/home/apps/steam.nix # TODO make this user-level instead of systemwide
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.
