@@ -2,9 +2,12 @@
 
 {
   fileSystems."/" = {
-    device = "/dev/root_vg/root";
+    device = "/dev/disk/by-label/NixOSRoot";
     fsType = "btrfs";
-    options = [ "subvol=root" ];
+    options = [
+      "subvol=root"
+      "compress=zstd:3"
+    ];
   };
 
   boot.initrd.postResumeCommands = lib.mkAfter ''
@@ -34,20 +37,26 @@
   '';
 
   fileSystems."/persist" = {
-    device = "/dev/root_vg/root";
+    device = "/dev/disk/by-label/NixOSRoot";
     neededForBoot = true;
     fsType = "btrfs";
-    options = [ "subvol=persist" ];
+    options = [
+      "subvol=persist"
+      "compress=zstd:3"
+    ];
   };
 
   fileSystems."/nix" = {
-    device = "/dev/root_vg/root";
+    device = "/dev/disk/by-label/NixOSRoot";
     fsType = "btrfs";
-    options = [ "subvol=nix" ];
+    options = [
+      "subvol=nix"
+      "compress=zstd:3"
+    ];
   };
 
   fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/XXXX-XXXX";
+    device = "/dev/disk/by-label/Boot";
     fsType = "vfat";
   };
 }

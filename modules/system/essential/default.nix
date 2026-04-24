@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ../impermanence/default.nix
     ../locale/english.nix
     ../networking/iwd-sysd.nix
     ../security/default.nix

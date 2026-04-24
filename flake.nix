@@ -43,6 +43,7 @@
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nixcord.url = "github:FlameFlag/nixcord";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+    impermanence.url = "github:nix-community/impermanence";
   };
 
   outputs =
@@ -52,6 +53,7 @@
       auto-cpufreq,
       nixos-hardware,
       nix-cachyos-kernel,
+      impermanence,
       ...
     }:
     {
@@ -64,6 +66,7 @@
 
             nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd # TODO modularise into thonkpad/configuration.nix
             auto-cpufreq.nixosModules.default
+            impermanence.nixosModules.impermanence
 
             home-manager.nixosModules.home-manager
             {

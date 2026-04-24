@@ -40,6 +40,7 @@
     checkConfig = false;
     config = {
       modifier = "Mod4";
+
       input = {
         "type:touchpad" = {
           dwt = "disabled";
@@ -75,5 +76,19 @@
         inner = 12;
       };
     };
+    extraConfig = ''
+      blur enable
+      blur_passes 2
+      blur_radius 10
+      corner_radius 16
+      gaps inner 16
+      layer_effects "noctalia-bar-content-eDP-1" {
+          blur enable;
+          blur_xray enable;
+          blur_ignore_transparent enable;
+          blur_passes 2
+          blur_radius 10
+      }
+    '';
   };
 }

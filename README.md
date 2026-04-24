@@ -2,7 +2,7 @@
 The NixOS configuration that I use on all of my devices, using Impermanence, [Lix](https://lix.systems/), Flakes, and Home Manager
 
 # Advantages
-## Performance
+## ⚡️ Performance
 This setup will substantially outperform a standard Linux configuration in heat efficiency, power efficiency, and performance, due to the following tweaks:
 - `linux-cachyos-lto` kernels
 - `auto-cpufreq-rust`, which is more effective and dynamic than TLP or power-profiles-daemon
@@ -12,21 +12,26 @@ Laptop-specific:
 - `thermald` enabled
 - Enabled `rcu_lazy` option of CachyOS kernels for increased battery life (at the cost of slightly lower performance)
 
-## Security
+## 🛡️ Security
 - Apparmor enabled
 - Secure boot enabled
 - Firewalld enabled
 - LUKS encryption with TPM auto-unlock (wip)
 
-## Aesthetics
+## ✨ Aesthetics
 Includes both a highly customised Swayfx + Noctalia config with visual effects comparable to hyprland, and a highly customised KDE Plasma config with better icon and widget themes*
 
 (*Theming and KDE support not finished yet)
 
-## Declarative and immutable
-- Fully impermanent root `/` (wip)
-- No hardcoded paths or other quirks requiring `--impure`
+## 💨 Impermanence
+- Fully impermanent root `/` that is wiped on reboot
+- Any state to be kept must be explicitly declared (eg. remembered wifi networks)
 - 0 state drift (even compared to Fedora Atomic Desktops which can still have drift in places like .config)
+
+## 🛜 Networking
+Uses iwd instead of NetworkManager, which can establish a connection orders of magnetude faster. My `iwd-sysd.nix` has everything you need to replace NetworkManager, such as auto-connect and DHCP
+
+[Why I don't like NetworkManager](https://dawn-winery.github.io/dwb/dwb/networkmanager/linux/2026/04/17/Complaining-about-NetworkManager.html)
 
 # Using the config
 It is best to start with `hosts/generic` and go from there.
@@ -43,7 +48,7 @@ It is best to start with `hosts/generic` and go from there.
 
 - You can copy `users/sofia` but make sure to change it (and its contents) to your preferred username. You will also need to update `users.nix`
 
-## Hardware support
+## 🖥️ Hardware support
 
 - AMD Ryzen CPUs: Supported and working
 - Intel CPUs: Supported, untested
@@ -56,15 +61,15 @@ It is best to start with `hosts/generic` and go from there.
 # My hardware
 ## Laptop
 ```
+sofia@thonkpad
+
 Host: ThinkPad X13 Gen 4 Magnesium
-Kernel: Linux-cachyos-lto-zen4
 Display: 1920x1200 @ 1.25x in 13", 60 Hz [Built-in]
 WM: SwayFX + Noctalia
 CPU: AMD Ryzen 7 PRO 7840U x86_64 (16) @ 3.30 GHz
 GPU: AMD Radeon 780M Graphics [Integrated]
 Memory: 32.00 GiB
 Disk (/): 952.87 GiB
-Bootloader: Limine (Secure boot enabled)
 ```
 ## Desktop PC
 ```
@@ -74,7 +79,7 @@ DE: KDE Plasma Wayland
 
 # Future plans
 - Use flake-parts and import-tree to create a Dendritic setup
-- Add GNOME support
+- Add GNOME and Deepin support
 - Come up with OS name and make it into an ISO
 
 I learned Nix using this amazing guide: https://nixos-and-flakes.thiscute.world/nixos-with-flakes/
