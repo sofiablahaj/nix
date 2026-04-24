@@ -1,15 +1,6 @@
 { lib, ... }:
 
 {
-  fileSystems."/" = {
-    device = "/dev/disk/by-label/NixOSRoot";
-    fsType = "btrfs";
-    options = [
-      "subvol=root"
-      "compress=zstd:3"
-    ];
-  };
-
   boot.initrd.postResumeCommands = lib.mkAfter ''
     mkdir /btrfs_tmp
     mount /dev/root_vg/root /btrfs_tmp
@@ -35,28 +26,4 @@
     btrfs subvolume create /btrfs_tmp/root
     umount /btrfs_tmp
   '';
-
-  fileSystems."/persist" = {
-    device = "/dev/disk/by-label/NixOSRoot";
-    neededForBoot = true;
-    fsType = "btrfs";
-    options = [
-      "subvol=persist"
-      "compress=zstd:3"
-    ];
-  };
-
-  fileSystems."/nix" = {
-    device = "/dev/disk/by-label/NixOSRoot";
-    fsType = "btrfs";
-    options = [
-      "subvol=nix"
-      "compress=zstd:3"
-    ];
-  };
-
-  fileSystems."/boot" = {
-    device = "/dev/disk/by-label/Boot";
-    fsType = "vfat";
-  };
 }

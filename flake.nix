@@ -39,6 +39,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    disko = {
+      url = "github:nix-community/disko/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nixcord.url = "github:FlameFlag/nixcord";
@@ -54,6 +59,7 @@
       nixos-hardware,
       nix-cachyos-kernel,
       impermanence,
+      disko,
       ...
     }:
     {
@@ -67,6 +73,7 @@
             nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd # TODO modularise into thonkpad/configuration.nix
             auto-cpufreq.nixosModules.default
             impermanence.nixosModules.impermanence
+	    disko.nixosModules.disko
 
             home-manager.nixosModules.home-manager
             {

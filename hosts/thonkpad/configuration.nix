@@ -5,6 +5,7 @@
   imports = [
     # Machine-specific configuration
     ./hardware.nix
+    ./disko.nix
     ./packages.nix # Machine-specific system-level packages
 
     # Core system

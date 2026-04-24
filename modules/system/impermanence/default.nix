@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./filesystem.nix
+    ./wipe.nix
   ];
   environment.persistence."/persist" = {
     enable = true;
