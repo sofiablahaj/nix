@@ -11,6 +11,7 @@
     ./virtualisation.nix
     ./lix.nix
     ./fonts.nix
+    ./polkit.nix
     ./global-packages.nix
   ];
 
@@ -19,9 +20,6 @@
   hardware.bluetooth.enable = true;
 
   # Authentication
-  security.polkit.enable = true;
-  services.gnome.gnome-keyring.enable = true;
-  security.pam.services.greetd.enableGnomeKeyring = true; # TODO make this optional if using plasma login manager
   security.sudo-rs.enable = true;
 
   # Environment
