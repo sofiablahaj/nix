@@ -2,9 +2,9 @@
 
 {
   home.packages = with pkgs; [
-    xfce.thunar
-    xfce.thunar-volman
-    xfce.thunar-vcs-plugin
-    xfce.thunar-archive-plugin
+    thunar
+    thunar-volman
+    thunar-vcs-plugin
+    thunar-archive-plugin
   ];
 }

@@ -6,5 +6,6 @@
   ];
   home.packages = with pkgs; [
     prismlauncher
+    #steam-devices-udev-rules
   ];
 }

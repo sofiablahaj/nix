@@ -14,10 +14,14 @@
     gpu-screen-recorder
     gpu-screen-recorder-gtk
     mpv
-    video-trimmer
     gradia
-    kdePackages.kdenlive
     yt-dlp
+
+    # Editing
+    kdePackages.kdenlive
+    video-trimmer
+    tenacity
+    rawtherapee
 
     # Utilities
     keepassxc

@@ -60,6 +60,7 @@
       nix-cachyos-kernel,
       impermanence,
       disko,
+      nix-flatpak,
       ...
     }:
     {
@@ -73,7 +74,8 @@
             nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd # TODO modularise into thonkpad/configuration.nix
             auto-cpufreq.nixosModules.default
             impermanence.nixosModules.impermanence
-	    disko.nixosModules.disko
+            disko.nixosModules.disko
+            nix-flatpak.nixosModules.nix-flatpak
 
             home-manager.nixosModules.home-manager
             {
