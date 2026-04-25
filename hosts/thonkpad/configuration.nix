@@ -10,7 +10,6 @@
 
     # Core system
     ../../modules/system/boot/limine-secure.nix
-    ../../modules/system/kernel/amd/cachyos.nix
 
     ../../modules/system/hardware/amd-cpu.nix
     ../../modules/system/hardware/amd-gpu.nix

@@ -26,5 +26,6 @@
     # Utilities
     keepassxc
     localsend
+    virt-manager
   ];
 }

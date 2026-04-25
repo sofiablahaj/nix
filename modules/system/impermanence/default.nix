@@ -4,6 +4,8 @@
   imports = [
     ./wipe.nix
   ];
+  boot.initrd.supportedFilesystems = [ "btrfs" ];
+
   environment.persistence."/persist" = {
     enable = true;
     hideMounts = true;

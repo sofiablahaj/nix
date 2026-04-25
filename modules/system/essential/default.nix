@@ -8,6 +8,7 @@
     ../security/default.nix
 
     ./performance.nix
+    ./virtualisation.nix
     ./lix.nix
     ./fonts.nix
     ./global-packages.nix

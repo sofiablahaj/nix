@@ -34,19 +34,14 @@ Uses iwd instead of NetworkManager, which can establish a connection orders of m
 [Why I don't like NetworkManager](https://dawn-winery.github.io/dwb/dwb/networkmanager/linux/2026/04/17/Complaining-about-NetworkManager.html)
 
 # Using the config
-It is best to start with `hosts/generic` and go from there.
+1. [Download NixOS](https://channels.nixos.org/nixos-25.11/latest-nixos-minimal-x86_64-linux.iso) and flash it to a USB (using [Popsicle](https://github.com/pop-os/popsicle) is recommended)
+2. Boot into the USB
+3. `curl https://gitlab.com/sofiablahaj/nix/-/raw/main/install.bash | bash`
+4. In the script, select "Custom" when it asks your machine, the other presets are only for my specific hardware!
 
-- Copy the system's generated `hardware-configuration.nix` into `hosts/generic/hardware.nix`.
+Optional: After installation you should replace `limine.nix` with `limine-secure.nix` in `/etc/nixos/hosts/nixos/configuration.nix`. Note that you must enable Setup Mode in your UEFI settings for Secure Boot before doing this.
 
-- Add the modules for your CPU and GPU, or add `kernel/linux.nix` if you are in a VM
-
-- Import `laptop.nix` if you are on a laptop 
-
-- Switch from `boot/limine` to `boot/limine-secure` if you are on bare metal. (You will first need to enable Setup Mode in Secure Boot settings of your UEFI)
-
-- Add a desktop environment, currently the only options are KDE Plasma or Swayfx with Noctalia
-
-- You can copy `users/sofia` but make sure to change it (and its contents) to your preferred username. You will also need to update `users.nix`
+(WARNING: INSTALL SCRIPT IS WIP AND UNTESTED CURRENTLY)
 
 ## 🖥️ Hardware support
 
@@ -80,6 +75,5 @@ DE: KDE Plasma Wayland
 # Future plans
 - Use flake-parts and import-tree to create a Dendritic setup
 - Add GNOME and Deepin support
-- Come up with OS name and make it into an ISO
 
 I learned Nix using this amazing guide: https://nixos-and-flakes.thiscute.world/nixos-with-flakes/
