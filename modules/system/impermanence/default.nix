@@ -15,6 +15,7 @@
       "/var/lib/nixos"
       "/var/lib/systemd/coredump"
       "/var/lib/iwd"
+      "/etc/nixos"
       {
         directory = "/var/lib/colord";
         user = "colord";
@@ -24,7 +25,7 @@
     ];
     files = [
       "/etc/machine-id"
-      "/etc/static/ssh/ssh_known_hosts"
+      "/etc/nixos/modules/system/impermanence/default.nix"
     ];
     users.sofia = {
       directories = [
