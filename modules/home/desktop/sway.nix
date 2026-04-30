@@ -6,7 +6,9 @@
 {
   imports = [
     ./noctalia.nix
-    ./qt.nix
+
+    ../theme/qt.nix
+    ../theme/gtk.nix
   ];
 
   home.packages = with pkgs; [
@@ -89,6 +91,7 @@
           blur_passes 2
           blur_radius 10
       }
+      default_border pixel 5 # Hide titlebar
     '';
   };
 }

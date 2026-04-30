@@ -2,7 +2,7 @@
 
 {
   imports = [
-    #../apps/steam.nix # Does not work in Home Manager
+    ../steam/homemgr.nix # This is the only one that works for some reason
   ];
   home.packages = with pkgs; [
     prismlauncher

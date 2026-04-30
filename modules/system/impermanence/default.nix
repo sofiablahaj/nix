@@ -25,7 +25,7 @@
     ];
     files = [
       "/etc/machine-id"
-      "/etc/nixos/modules/system/impermanence/default.nix"
+      #"/root/.local/share/nix/trusted-settings.json"
     ];
     users.sofia = {
       directories = [

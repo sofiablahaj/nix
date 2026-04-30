@@ -1,5 +1,5 @@
 {
-  description = "NixOS top-level flake";
+  description = "TetoNix versatile NixOS configuration";
 
   nixConfig = {
     extra-substituters = [
@@ -44,6 +44,15 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    plasma-manager = {
+      url = "github:nix-community/plasma-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+    };
+
+    sops-nix.url = "github:Mic92/sops-nix";
+    sops-nix.inputs.nixpkgs.follows = "nixpkgs";
+
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nixcord.url = "github:FlameFlag/nixcord";
@@ -61,6 +70,8 @@
       impermanence,
       disko,
       nix-flatpak,
+      sops-nix,
+      plasma-manager,
       ...
     }:
     {
@@ -75,13 +86,14 @@
             auto-cpufreq.nixosModules.default
             impermanence.nixosModules.impermanence
             disko.nixosModules.disko
-            nix-flatpak.nixosModules.nix-flatpak
+            #inputs.plasma-manager.homeModules.plasma-manager # Causing error: The option `home' does not exist. Definition values: In `/nix/store/-source/modules/apps/okular.nix':
 
             home-manager.nixosModules.home-manager
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
               home-manager.extraSpecialArgs = { inherit inputs; };
+              home-manager.extraSpecialArgs.flake-inputs = inputs;
 
               home-manager.users.sofia = import ./users/sofia/home.nix;
             }

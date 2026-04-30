@@ -34,4 +34,6 @@
   # Miscellaneous
   programs.fish.enable = true;
   home-manager.backupFileExtension = "hm~";
+  services.flatpak.enable = true;
+  xdg.portal.enable = true;
 }

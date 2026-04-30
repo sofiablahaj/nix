@@ -1,5 +1,6 @@
 {
   pkgs,
+  flake-inputs,
   ...
 }:
 
@@ -9,6 +10,9 @@
     ../../modules/home/meta/gaming.nix
     ../../modules/home/meta/cli-packages.nix
     ../../modules/home/meta/gui-packages.nix
+
+    ../../modules/home/meta/flatpaks.nix
+    flake-inputs.nix-flatpak.homeManagerModules.nix-flatpak
   ];
 
   home.username = "sofia";
@@ -27,6 +31,7 @@
   programs.ssh = {
     enable = true;
   };
+  services.ssh-agent.enable = true;
 
   home.stateVersion = "25.11"; # dont change
 }

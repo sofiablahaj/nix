@@ -1,7 +1,8 @@
 { pkgs, ... }:
-
 {
   home.packages = with pkgs; [
-    adw-gtk3
+    steam
+    gamescope
+    cage
   ];
 }

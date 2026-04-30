@@ -3,7 +3,8 @@
 {
   imports = [
     ../cli/ollama.nix
-    ../cli/fish.nix
+    ../cli/fish/default.nix
+    ../cli/nh.nix
   ];
   home.packages = with pkgs; [
     # *fetch
@@ -22,6 +23,7 @@
     fd
     jq
     aria2
+    bubblewrap
 
     # Common utilities
     python3

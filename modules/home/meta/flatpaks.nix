@@ -1,10 +1,15 @@
 { flake-inputs, ... }:
 
 {
-  imports = [ flake-inputs.flatpaks.homeManagerModules.nix-flatpak ];
+  imports = [ flake-inputs.nix-flatpak.homeManagerModules.nix-flatpak ];
 
-  services.flatpak.packages = [
-    "org.gimp.GIMP"
-    "org.turbowarp.TurboWarp"
-  ];
+  services.flatpak = {
+    enable = true;
+    packages = [
+      "org.gimp.GIMP"
+      "org.turbowarp.TurboWarp"
+      #"com.valvesoftware.Steam"
+      "com.rustdesk.RustDesk"
+    ];
+  };
 }
