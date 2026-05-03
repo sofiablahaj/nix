@@ -1,5 +1,5 @@
 # Thinkpad laptop
-{ ... }:
+{ import-tree, ... }:
 
 {
   imports = [
@@ -15,12 +15,11 @@
     ../../modules/system/hardware/amd-gpu.nix
     ../../modules/system/hardware/laptop.nix # thermald and rcu_lazy
 
-    # Display manager
-    ../../modules/system/displaymgr/tuigreet.nix
+    # Desktop environment
+    (import-tree ../../modules/system/desktop/gnome)
 
     # System utilities
     ../../modules/system/essential/default.nix # Miscellaneous configs
-    #../../modules/home/apps/steam.nix # TODO make this user-level instead of systemwide
   ];
 
   networking.hostName = "thonkpad"; # Define your hostname.

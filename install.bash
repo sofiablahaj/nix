@@ -24,7 +24,7 @@ if [ "$selected" = "Thinkpad" ]; then
 
 elif [ "$selected" = "Desktop" ]; then
   export NIXOS_INSTALLING_SYSTEM="nixbox"
-  cp nix/hosts/desktop/disko.nix /tmp/disko.nix
+  cp nix/hosts/nixbox/disko.nix /tmp/disko.nix
 
 elif [ "$selected" = "Generic VM" ]; then
   export NIXOS_INSTALLING_SYSTEM="generic"

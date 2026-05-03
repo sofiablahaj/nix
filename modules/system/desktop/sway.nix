@@ -9,6 +9,8 @@
 
     ../theme/qt.nix
     ../theme/gtk.nix
+
+    ../gnome/polkit.nix
   ];
 
   home.packages = with pkgs; [

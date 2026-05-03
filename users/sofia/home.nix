@@ -1,26 +1,17 @@
 {
   pkgs,
   flake-inputs,
+  import-tree,
   ...
 }:
 
 {
   imports = [
-    ../../modules/home/desktop/sway.nix
-    ../../modules/home/meta/gaming.nix
-    ../../modules/home/meta/cli-packages.nix
-    ../../modules/home/meta/gui-packages.nix
-
-    ../../modules/home/meta/flatpaks.nix
-    flake-inputs.nix-flatpak.homeManagerModules.nix-flatpak
+    (import-tree ../../modules/home/meta)
   ];
 
   home.username = "sofia";
   home.homeDirectory = "/home/sofia";
-
-  home.packages = with pkgs; [
-    telegram-desktop
-  ];
 
   programs.git = {
     enable = true;

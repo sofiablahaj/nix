@@ -1,5 +1,7 @@
-# My NixOS config
+# TetoNix
 The NixOS configuration that I use on all of my devices, using Impermanence, [Lix](https://lix.systems/), Flakes, and Home Manager
+
+(Not fully complete yet, but usable)
 
 # Advantages
 ## ⚡️ Performance
@@ -42,6 +44,8 @@ Uses iwd instead of NetworkManager, which can establish a connection orders of m
 Optional: After installation you should replace `limine.nix` with `limine-secure.nix` in `/etc/nixos/hosts/nixos/configuration.nix`. Note that you must enable Setup Mode in your UEFI settings for Secure Boot before doing this.
 
 (WARNING: INSTALL SCRIPT IS WIP AND UNTESTED CURRENTLY)
+
+Note that this config does come with unfree software, such as Steam or RustDesk's libsciter dependency
 
 ## 🖥️ Hardware support
 

@@ -10,7 +10,7 @@
     VERSION_CODENAME="${config.system.nixos.codeName}"
     VERSION_ID="${config.system.nixos.release}"
     BUILD_ID="${config.system.nixos.version}"
-    HOME_URL="https://nixos.org/"
+    HOME_URL="https://gitlab.com/sofiablahaj/nix"
     SUPPORT_URL="https://nixos.org/community.html"
     BUG_REPORT_URL="https://github.com/NixOS/nixpkgs/issues"
   '';
