@@ -9,5 +9,6 @@
     bat
     zellij
     autoPatchelfHook
+    wl-clipboard-rs
   ];
 }

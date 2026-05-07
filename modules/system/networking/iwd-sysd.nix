@@ -26,6 +26,8 @@
     };
     Settings = {
       AutoConnect = true;
+      AddressRandomization = "network"; # Randomise MAC address per-network
+      IPv6PrivacyExtensions = "yes";
     };
   };
 

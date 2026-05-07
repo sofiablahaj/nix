@@ -5,12 +5,11 @@
 
 {
   imports = [
+    ../essential/wm.nix
+
     ./noctalia.nix
 
-    ../theme/qt.nix
-    ../theme/gtk.nix
-
-    ../gnome/polkit.nix
+    ../theme/darkly-qt.nix
   ];
 
   home.packages = with pkgs; [

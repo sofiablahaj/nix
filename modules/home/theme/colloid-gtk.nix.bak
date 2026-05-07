@@ -1,0 +1,18 @@
+{ pkgs, config, ... }:
+
+{
+  programs.gnome-shell = {
+    enable = true;
+    theme = {
+      name = "Colloid-Dark";
+      package = pkgs.colloid-gtk-theme;
+    };
+  };
+  gtk = {
+    theme = {
+      name = "Colloid-Dark";
+      package = pkgs.colloid-gtk-theme;
+    };
+  };
+  gtk.gtk4.theme = config.gtk.theme;
+}

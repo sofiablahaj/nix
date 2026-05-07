@@ -38,6 +38,7 @@
     nil
     nixd
     devenv
+    nix-init
 
     # TUIs
     bluetui

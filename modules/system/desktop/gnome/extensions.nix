@@ -1,9 +1,16 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    gnomeExtensions.blur-my-shell
-    gnomeExtensions.luminus-desktop
-    gnomeExtensions.dash-to-panel
+  home-manager.sharedModules = [
+    {
+      programs.gnome-shell.extensions = [
+        { package = pkgs.gnomeExtensions.dash-to-panel; }
+        { package = pkgs.gnomeExtensions.luminus-desktop; }
+        { package = pkgs.gnomeExtensions.blur-my-shell; }
+        { package = pkgs.gnomeExtensions.advanced-alttab-window-switcher; }
+        { package = pkgs.gnomeExtensions.rounded-corners; }
+        { package = pkgs.gnomeExtensions.rounded-window-corners-reborn; }
+      ];
+    }
   ];
 }

@@ -7,7 +7,11 @@
 
 {
   imports = [
-    (import-tree ../../modules/home/meta)
+    # (import-tree ../../modules/home/meta) # Causes infinite recursion no matter what
+    ../../modules/home/meta/cli-packages.nix
+    ../../modules/home/meta/gui-packages.nix
+    ../../modules/home/meta/flatpaks.nix
+    ../../modules/home/meta/gaming.nix
   ];
 
   home.username = "sofia";

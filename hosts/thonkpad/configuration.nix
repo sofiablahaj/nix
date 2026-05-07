@@ -16,7 +16,8 @@
     ../../modules/system/hardware/laptop.nix # thermald and rcu_lazy
 
     # Desktop environment
-    (import-tree ../../modules/system/desktop/gnome)
+    #(import-tree ../../modules/system/desktop/gnome) # Causes infinite recursion even if i delete default.nix
+    ../../modules/system/desktop/gnome/default.nix
 
     # System utilities
     ../../modules/system/essential/default.nix # Miscellaneous configs

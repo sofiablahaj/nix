@@ -11,7 +11,6 @@
     ./virtualisation.nix
     ./lix.nix
     ./fonts.nix
-    ./polkit.nix
     ./global-packages.nix
   ];
 
@@ -24,7 +23,6 @@
 
   # Environment
   environment.variables.EDITOR = "nvim";
-  environment.variables.XDG_DATA_DIRS = "$XDG_DATA_DIRS:/usr/share:/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share";
   environment.variables.NIXOS_OZONE_WL = "1";
   environment.pathsToLink = [
     "/share/applications"

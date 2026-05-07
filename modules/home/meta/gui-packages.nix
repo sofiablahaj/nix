@@ -2,10 +2,8 @@
 
 {
   imports = [
-    ../apps/foot.nix
     ../apps/helium.nix
     ../apps/zed.nix
-    ../apps/thunar.nix
     ../apps/discord.nix
   ];
 

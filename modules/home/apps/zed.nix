@@ -66,7 +66,10 @@
           TERM = "foot";
         };
         font_family = "AdwaitaMono Nerd Font";
-        #font_features = "liga";
+        font_features = {
+          "liga" = true;
+          "calt" = true;
+        };
         font_size = 16;
         line_height = "comfortable";
         option_as_meta = false;
