@@ -24,7 +24,7 @@
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
-  boot.initrd.supportedFilesystems = [ "btrfs" ];
+  #boot.initrd.supportedFilesystems = [ "btrfs" ];
 
   # fileSystems."/" =
   #   { device = "/dev/disk/by-uuid/8797bc7d-4d05-4b38-a730-2f09dbc2d60c";

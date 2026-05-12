@@ -5,6 +5,7 @@
     ./wipe.nix
   ];
   boot.initrd.supportedFilesystems = [ "btrfs" ];
+  boot.initrd.kernelModules = [ "btrfs" ];
 
   environment.persistence."/persist" = {
     enable = true;
@@ -34,6 +35,7 @@
         "Pictures"
         "Documents"
         "Videos"
+        "Projects"
         "nix"
         {
           directory = ".gnupg";

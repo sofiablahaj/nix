@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ../apps/helium.nix
+    ../apps/browser/chrome/helium.nix
     ../apps/zed.nix
     ../apps/discord.nix
   ];

@@ -3,6 +3,7 @@
 {
   home-manager.sharedModules = [
     {
+      programs.gnome-shell.enable = true;
       programs.gnome-shell.extensions = [
         { package = pkgs.gnomeExtensions.dash-to-panel; }
         { package = pkgs.gnomeExtensions.luminus-desktop; }

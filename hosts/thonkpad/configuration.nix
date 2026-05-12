@@ -17,7 +17,7 @@
 
     # Desktop environment
     #(import-tree ../../modules/system/desktop/gnome) # Causes infinite recursion even if i delete default.nix
-    ../../modules/system/desktop/gnome/default.nix
+    ../../modules/system/desktop/sway.nix
 
     # System utilities
     ../../modules/system/essential/default.nix # Miscellaneous configs

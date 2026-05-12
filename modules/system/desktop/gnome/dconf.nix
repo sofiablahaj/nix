@@ -6,7 +6,8 @@
       dconf.settings = {
         #"org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
-        "org/gnome/desktop/background".picture-uri = "/home/sofia/nix/branding/wallpaper.jpg"; # TODO make this username-neutral
+        "org/gnome/desktop/background".picture-uri = "file:///home/sofia/nix/branding/wallpaper.jpg"; # TODO make this username-neutral
+        "org/gnome/desktop/background".picture-uri-dark = "file:///home/sofia/nix/branding/wallpaper.jpg";
 
         "org/gnome/mutter".experimental-features = [
           "scale-monitor-framebuffer"

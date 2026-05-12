@@ -25,4 +25,6 @@
     "net.ipv4.conf.all.accept_source_route" = false;
   };
 
+  services.hardware.bolt.enable = true;
+
 }

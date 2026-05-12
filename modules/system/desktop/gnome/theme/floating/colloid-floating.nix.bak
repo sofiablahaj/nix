@@ -1,0 +1,12 @@
+{ ... }:
+
+{
+
+(pkgs.colloid-gtk-theme.override {
+  themeVariants = ["things"]; # default: blue
+  colorVariants = ["things" ]; # default: all
+  sizeVariants = ["things"]; # default: standard
+  tweaks = ["things"];
+}
+)
+}

@@ -8,7 +8,14 @@
     equibop.enable = true;
 
     # Theming
-    quickCss = "/* css goes here */";
+    quickCss = "
+    section.panels__5e434, div.inner__74017 {
+      border-radius: 8px !important;
+    }
+    * {
+      font-family: Adwaita Sans, Inter, sans-serif;
+    }
+    ";
     config = {
       useQuickCss = true;
       frameless = true;

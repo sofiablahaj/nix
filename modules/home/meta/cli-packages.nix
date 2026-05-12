@@ -24,6 +24,7 @@
     jq
     aria2
     bubblewrap
+    gcc
 
     # Common utilities
     python3
