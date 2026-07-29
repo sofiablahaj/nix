@@ -23,7 +23,7 @@
         satty
       ];
 
-      xdg.portal.enable = true;
+      #xdg.portal.enable = true;
       xdg.portal.extraPortals = [
         pkgs.xdg-desktop-portal-wlr
         pkgs.xdg-desktop-portal-gtk
@@ -85,13 +85,6 @@
           blur_radius 10
           corner_radius 16
           gaps inner 16
-          layer_effects "noctalia-bar-content-eDP-1" {
-              blur enable;
-              blur_xray enable;
-              blur_ignore_transparent enable;
-              blur_passes 2
-              blur_radius 10
-          }
           default_border pixel 5 # Hide titlebar
         '';
       };

@@ -1,0 +1,14 @@
+{ ... }:
+
+{
+  systemd.services.tetodeckupdater = {
+    enable = false;
+    after = [ "network.target" ];
+    wantedBy = [ "default.target" ];
+    description = "Automatically update in the background";
+    serviceConfig = {
+      Type = "simple";
+      ExecStart = "/my/cool/user/service";
+    };
+  };
+}

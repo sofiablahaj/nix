@@ -12,6 +12,7 @@
     ./lix.nix
     ./fonts.nix
     ./global-packages.nix
+    ./zswap.nix
   ];
 
   # Hardware
@@ -34,4 +35,5 @@
   home-manager.backupFileExtension = "hm~";
   services.flatpak.enable = true;
   xdg.portal.enable = true;
+  environment.etc."nixos".source = /home/sofia/nix;
 }

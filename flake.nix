@@ -5,7 +5,7 @@
     extra-substituters = [
       "https://noctalia.cachix.org" # Noctalia shell binary cache
       "https://cache.garnix.io" # Garnix cache for many things
-      "https://attic.xuyh0120.win/lantian" # Cache for nix-cachyos-kerne
+      "https://attic.xuyh0120.win/lantian" # Cache for nix-cachyos-kernel
       "https://cache.puppygirls.net/main" # My friend's cache
     ];
     extra-trusted-public-keys = [
@@ -68,6 +68,7 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     impermanence.url = "github:nix-community/impermanence";
     import-tree.url = "github:vic/import-tree";
+    bwm.url = "github:dy-tea/bwm";
   };
 
   outputs =

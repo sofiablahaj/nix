@@ -4,7 +4,6 @@
   imports = [ inputs.nixcord.homeModules.nixcord ];
   programs.nixcord = {
     enable = true;
-
     equibop.enable = true;
 
     # Theming
@@ -27,6 +26,21 @@
         expressionCloner.enable = true;
         noBlockedMessages.enable = true;
         messageLogger.enable = true;
+        betterGifAltText.enable = true;
+        consoleJanitor.enable = true;
+        fixFileExtensions.enable = true;
+        forwardAnywhere.enable = true;
+        gifCollections.enable = true;
+        iRememberYou.enable = true;
+        noNitroUpsell.enable = true;
+        pinDms.enable = true;
+        selfForward.enable = true;
+        serverInfo.enable = true;
+        userMessagePronouns.enable = true;
+        validReply.enable = true;
+        whoReacted.enable = true;
+        volumeBooster.enable = true;
+        whosWatching.enable = true;
       };
     };
   };

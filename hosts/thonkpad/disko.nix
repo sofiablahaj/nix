@@ -18,7 +18,10 @@
                 type = "filesystem";
                 format = "vfat";
                 mountpoint = "/boot";
-                mountOptions = [ "umask=0077" ];
+                mountOptions = [
+                  "umask=0077"
+                  "noauto"
+                ];
               };
             };
             root = {
@@ -57,7 +60,6 @@
       };
     };
   };
-
 
   fileSystems."/home".neededForBoot = true;
   fileSystems."/persist".neededForBoot = true;

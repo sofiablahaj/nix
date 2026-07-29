@@ -3,6 +3,7 @@
 {
   imports = [
     ./aliases.nix
+    ./functions.nix
   ];
 
   programs.atuin.enable = true;

@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./wipe.nix
+    ./wipe2.nix
   ];
   boot.initrd.supportedFilesystems = [ "btrfs" ];
   boot.initrd.kernelModules = [ "btrfs" ];

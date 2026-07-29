@@ -9,7 +9,7 @@
     ./packages.nix # Machine-specific system-level packages
 
     # Core system
-    ../../modules/system/boot/limine-secure.nix
+    ../../modules/system/boot/limine.nix
 
     ../../modules/system/hardware/amd-cpu.nix
     ../../modules/system/hardware/amd-gpu.nix
@@ -17,6 +17,7 @@
 
     # Desktop environment
     #(import-tree ../../modules/system/desktop/gnome) # Causes infinite recursion even if i delete default.nix
+    ../../modules/system/desktop/options.nix
     ../../modules/system/desktop/sway.nix
 
     # System utilities
@@ -31,4 +32,6 @@
 
   # Enable legacy graphics for wine and steam
   hardware.graphics.enable32Bit = true;
+
+  tetoNix.desktop.sway.enable = true;
 }

@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  tetoNix.gnome.polkit.enable = true;
+
   services.desktopManager.gnome.enable = true;
 
   # To disable installing GNOME's suite of applications
