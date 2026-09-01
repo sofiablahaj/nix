@@ -47,19 +47,23 @@ Uses iwd instead of NetworkManager, which can establish a connection orders of m
 # My hardware
 ## Laptop
 ```
-sofia@thonkpad
-
 Host: ThinkPad X13 Gen 4 Magnesium
 Display: 1920x1200 @ 1.25x in 13", 60 Hz [Built-in]
-WM: SwayFX + Noctalia
 CPU: AMD Ryzen 7 PRO 7840U x86_64 (16) @ 3.30 GHz
 GPU: AMD Radeon 780M Graphics [Integrated]
 Memory: 32.00 GiB
-Disk (/): 952.87 GiB
+Disk (/): 952.87 GiB (1 Tb)
+WM: SwayFX + Noctalia
 ```
 ## Desktop PC
 ```
-(not installed yet)
+Display (Odyssey G5): 2560x1440 in 32", 180 Hz [External]
+CPU: AMD Ryzen 7 7800X3D (16) @ 5.05 GHz
+GPU 1: AMD Radeon RX 9070 XT [Discrete]
+GPU 2: AMD Raphael [Integrated]
+Memory: 32GiB
+Disk: 1.82 TiB (2 Tb)
+Motherboard: ASUS ROG Strix B650 Gaming Wifi
 DE: KDE Plasma Wayland
 ```
 
