@@ -33,6 +33,8 @@
     librewolf
     lz4
     keyd
+    gitnuro
+    distrobox
 
     # Programming
     vscodium
