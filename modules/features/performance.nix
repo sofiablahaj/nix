@@ -1,9 +1,7 @@
 { pkgs, ... }:
 
 {
-  # auto-cpufreq-rust
-  services.power-profiles-daemon.enable = false;
-  services.auto-cpufreq.enable = true;
+  services.power-profiles-daemon.enable = true;
 
   services.ananicy = {
     enable = true;

@@ -7,5 +7,8 @@
     noto-fonts-color-emoji
     adwaita-fonts
     nerd-fonts.adwaita-mono
+    nerd-fonts.symbols-only
+    dm-mono
+    inter
   ];
 }

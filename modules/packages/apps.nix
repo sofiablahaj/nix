@@ -1,23 +1,58 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   environment.systemPackages = with pkgs; [
     # Multimedia
-    gpu-screen-recorder
-    gpu-screen-recorder-gtk
+    #gpu-screen-recorder
+    #gpu-screen-recorder-gtk
+    #gpu-screen-recorder-ui
     mpv
     yt-dlp
+    haruna
+    ytmdesktop
+    prismlauncher
 
     # Editing
     kdePackages.kdenlive
     video-trimmer
     tenacity
     rawtherapee
+    krita
 
     # Utilities
-    keepassxc
+    inputs.nixpkgs-master.legacyPackages.${system}.chipass
     localsend
-    virt-manager
     winePackages.wayland
+    sassc
+    obsidian
+    thunderbird
+    retroarch
+    mission-center
+    transmission_4-qt
+    cloudflare-warp
+    librewolf
+    lz4
+    keyd
+
+    # Programming
+    vscodium
+    zed-editor
+    clang
+    clang-tools
+    meson
+    xwin
+
+    # School
+    libreoffice-qt
+    qalculate-gtk
+    premake5
+    foliate
+
+    # Visual
+    darkly
+
+    # Chat
+    equibop
+    telegram-desktop
   ];
 }

@@ -2,7 +2,6 @@
 
 {
   imports = [
-    ./disko.nix
     ./hardware.nix
     (inputs.import-tree ../../modules)
   ];
@@ -20,6 +19,6 @@
   networking.hostName = "thinkpad"; # Define your hostname.
 
   # Before changing this value read the documentation for this option
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.05";
 
 }

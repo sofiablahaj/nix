@@ -43,7 +43,20 @@
   #     options = [ "fmask=0077" "dmask=0077" ];
   #   };
 
-  swapDevices = [ ];
+    fileSystems."/" =
+    { device = "/dev/disk/by-uuid/75a781d9-10e3-49fe-a246-a5292aa84d2f";
+      fsType = "ext4";
+    };
+
+  fileSystems."/boot" =
+    { device = "/dev/disk/by-uuid/B7BD-47BD";
+      fsType = "vfat";
+      options = [ "fmask=0077" "dmask=0077" ];
+    };
+
+  swapDevices =
+    [ { device = "/dev/disk/by-uuid/6f24f2fd-f4bf-4546-bc99-63f236da550c"; }
+    ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
