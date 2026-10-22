@@ -21,12 +21,17 @@
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs-master.url = "github:NixOS/nixpkgs";
 
-    helium.url = "github:amaanq/helium-flake";
-
-    /*kwin-effects-forceblur = {
-      url = "github:taj-ny/kwin-effects-forceblur";
+    helium = {
+      url = "github:amaanq/helium-flake";
       inputs.nixpkgs.follows = "nixpkgs";
-    };*/
+    };
+
+    /*
+      kwin-effects-forceblur = {
+        url = "github:taj-ny/kwin-effects-forceblur";
+        inputs.nixpkgs.follows = "nixpkgs";
+      };
+    */
 
     iwqt.url = "path:packages/iwqt";
 
@@ -37,21 +42,21 @@
   };
 
   outputs =
-  inputs@{ ... }:
-  {
-    nixosConfigurations = {
-      thinkpad = inputs.nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs; };
-        modules = [
-          ./hosts/thinkpad/config.nix
-          inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
-          {
-            nixpkgs.overlays = [
-              inputs.nix-cachyos-kernel.overlays.pinned
-            ];
-          }
-        ];
+    inputs@{ ... }:
+    {
+      nixosConfigurations = {
+        thinkpad = inputs.nixpkgs.lib.nixosSystem {
+          specialArgs = { inherit inputs; };
+          modules = [
+            ./hosts/thinkpad/config.nix
+            inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
+            {
+              nixpkgs.overlays = [
+                inputs.nix-cachyos-kernel.overlays.pinned
+              ];
+            }
+          ];
+        };
       };
     };
-  };
 }
