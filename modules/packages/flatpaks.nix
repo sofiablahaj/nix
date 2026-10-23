@@ -15,6 +15,7 @@
       "com.google.Chrome" # Only needed for syncing with school computers
       "org.signal.Signal"
       "com.dec05eba.gpu_screen_recorder"
+      "io.github.Soundux"
     ];
   };
 }
