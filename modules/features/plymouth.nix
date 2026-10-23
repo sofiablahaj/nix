@@ -4,10 +4,10 @@
   boot = {
     plymouth = {
       enable = true;
-      theme = "deusex";
+      theme = "deus_ex";
       themePackages = with pkgs; [
         (adi1090x-plymouth-themes.override {
-          selected_themes = [ "deusex" ];
+          selected_themes = [ "deus_ex" ];
         })
       ];
     };
