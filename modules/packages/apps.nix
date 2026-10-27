@@ -34,7 +34,7 @@
     qpwgraph
 
     # Programming
-    vscodium
+    inputs.nixpkgs-unstable.legacyPackages.${system}.vscodium
     zed-editor
     clang
     clang-tools
