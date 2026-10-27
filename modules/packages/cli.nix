@@ -25,7 +25,6 @@
     fish
     bat
     zellij
-    wl-clipboard
 
     # Common utilities
     python3

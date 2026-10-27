@@ -23,18 +23,16 @@
     inputs.nixpkgs-master.legacyPackages.${system}.chipass
     localsend
     winePackages.wayland
-    sassc
     obsidian
     thunderbird
-    retroarch
     mission-center
     transmission_4-qt
     cloudflare-warp
     librewolf
-    lz4
     keyd
     gitnuro
     distrobox
+    qpwgraph
 
     # Programming
     vscodium
@@ -56,5 +54,9 @@
     # Chat
     equibop
     telegram-desktop
+
+    # Gaming
+    retroarch
+    libretro-core-info
   ];
 }

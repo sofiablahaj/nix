@@ -4,6 +4,7 @@
   # Hardware
   services.upower.enable = true;
   hardware.bluetooth.enable = true;
+  
 
   # Authentication
   security.sudo-rs.enable = true;
