@@ -29,7 +29,6 @@
     transmission_4-qt
     cloudflare-warp
     librewolf
-    keyd
     gitnuro
     distrobox
     qpwgraph
