@@ -31,12 +31,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    /*
-      kwin-effects-forceblur = {
-        url = "github:taj-ny/kwin-effects-forceblur";
-        inputs.nixpkgs.follows = "nixpkgs";
-      };
-    */
+    kwin-effects-forceblur = {
+      url = "github:xarblu/kwin-effects-better-blur-dx";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     iwqt.url = "path:packages/iwqt";
 
