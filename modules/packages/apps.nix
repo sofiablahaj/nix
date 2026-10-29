@@ -20,7 +20,7 @@
     krita
 
     # Utilities
-    inputs.nixpkgs-master.legacyPackages.${system}.chipass
+    chipass
     localsend
     winePackages.wayland
     obsidian
