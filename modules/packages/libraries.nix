@@ -6,5 +6,6 @@
     sassc
     usbutils
     lz4
+    jdk25
   ];
 }
