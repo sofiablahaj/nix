@@ -31,6 +31,7 @@
     ffmpeg
     ollama-rocm
     popsicle
+    sshfs
 
     # Nix
     nix-output-monitor
