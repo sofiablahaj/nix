@@ -13,15 +13,18 @@
     konsole
     #union
     #breeze
+    plasma-welcome
   ];
 
   environment.systemPackages = [
-    /*inputs.kwin-effects-forceblur.packages.${pkgs.system}.default*/
+    inputs.kwin-effects-forceblur.packages.${pkgs.system}.default
     pkgs.kdePackages.kaccounts-providers
     pkgs.kdePackages.kaccounts-integration
     pkgs.kdePackages.kcolorchooser
+    pkgs.kdePackages.plasma-sdk
   ];
 
   programs.kde-pim.enable = true;
   programs.kdeconnect.enable = true;
+  environment.sessionVariables.NIXOS_OZONE_WL = "1";
 }
