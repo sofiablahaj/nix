@@ -1,17 +1,19 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = [
-    pkgs.steam-devices-udev-rules
+  environment.systemPackages = with pkgs; [
+    steam-devices-udev-rules
+    steamtinkerlaunch
   ];
 
   programs.steam = {
     enable = true;
     protontricks.enable = true;
-    #extest.enable = true; # Causing ERROR: ld.so: object '/nix/store/ -extest-1.0.2/lib/libextest.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.
+    extest.enable = true;
 
     extraCompatPackages = with pkgs; [
       dwproton-bin
+      proton-ge-bin
     ];
     extraPackages = with pkgs; [
       gamescope
