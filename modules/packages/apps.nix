@@ -34,6 +34,7 @@
     distrobox
     distroshelf
     qpwgraph
+    rustdesk-flutter
 
     # Programming
     inputs.nixpkgs-unstable.legacyPackages.${system}.vscodium
@@ -66,4 +67,11 @@
     retroarch
     libretro-core-info
   ];
+
+  programs = {
+    atuin = {
+      enable = true;
+      enableFishIntegration = true;
+    };
+  };
 }
