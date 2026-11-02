@@ -9,6 +9,7 @@
     mpv
     yt-dlp
     haruna
+    mpc-qt
     ytmdesktop
     prismlauncher
 
@@ -22,15 +23,16 @@
     # Utilities
     chipass
     localsend
-    winePackages.wayland
+    winePackages.waylandFull
     obsidian
     thunderbird
     mission-center
     transmission_4-qt
     cloudflare-warp
-    librewolf
+    firefox
     gitnuro
     distrobox
+    distroshelf
     qpwgraph
 
     # Programming
@@ -49,6 +51,12 @@
 
     # Visual
     darkly
+    qt6Packages.qtstyleplugin-kvantum
+    catppuccin-kvantum
+    (pkgs.catppuccin-kvantum.override {
+      variant = "mocha";
+      accent = "mauve";
+    })
 
     # Chat
     equibop
