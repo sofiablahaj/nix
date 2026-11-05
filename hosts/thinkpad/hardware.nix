@@ -24,7 +24,7 @@
     "xhci_hcd"
     "evdev"
   ];
-  boot.initrd.kernelModules = [ ];
+  boot.initrd.kernelModules = [ "amdgpu" ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
   #boot.initrd.supportedFilesystems = [ "btrfs" ];
