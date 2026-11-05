@@ -4,7 +4,6 @@
   # Hardware
   services.upower.enable = true;
   hardware.bluetooth.enable = true;
-  
 
   # Authentication
   security.sudo-rs.enable = true;
@@ -21,5 +20,10 @@
   programs.fish.enable = true;
   services.flatpak.enable = true;
   xdg.portal.enable = true;
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+    defaultNetwork.settings.dns_enabled = true;
+  };
   #environment.etc."nixos".source = /home/sofia/nix;
 }
