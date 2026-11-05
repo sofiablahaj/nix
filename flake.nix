@@ -41,7 +41,7 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
-    import-tree.url = "github:denful/import-tree/6fcfa909614de6dd6c712db8229b8c0261791e39";
+    import-tree.url = "github:denful/import-tree/6fcfa909614de6dd6c712db8229b8c0261791e39"; # Old commit without den bloat
   };
 
   outputs =
@@ -55,13 +55,7 @@
 
             inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
             inputs.hjem.nixosModules.default
-            # Sgnfcantly clan cd bt ds nt k
-            # { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
-            {
-              nixpkgs.overlays = [
-                inputs.nix-cachyos-kernel.overlays.pinned
-              ];
-            }
+            { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
           ];
         };
       };
