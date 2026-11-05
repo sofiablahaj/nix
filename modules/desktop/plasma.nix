@@ -9,7 +9,7 @@
   #qt.platformTheme = "plasma";
 
   environment.plasma6.excludePackages = with pkgs.kdePackages; [
-    discover
+    #discover
     konsole
     #union
     #breeze
