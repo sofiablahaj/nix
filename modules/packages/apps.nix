@@ -8,9 +8,8 @@
     #gpu-screen-recorder-ui
     mpv
     yt-dlp
-    haruna
     mpc-qt
-    ytmdesktop
+    #ytmdesktop
     prismlauncher
 
     # Editing
@@ -24,11 +23,9 @@
     chipass
     localsend
     winePackages.waylandFull
-    obsidian
     thunderbird
     mission-center
     transmission_4-qt
-    cloudflare-warp
     firefox
     gitnuro
     distrobox

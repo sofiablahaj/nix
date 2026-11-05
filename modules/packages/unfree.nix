@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ pkgs, lib, ... }:
 
 {
   nixpkgs.config.allowUnfreePredicate =
@@ -9,4 +9,9 @@
       "steam"
       "steam-unwrapped"
     ];
+
+  environment.systemPackages = with pkgs; [
+    cloudflare-warp
+    obsidian
+  ];
 }
