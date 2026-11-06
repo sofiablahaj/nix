@@ -8,10 +8,12 @@
       "cloudflare-warp"
       "steam"
       "steam-unwrapped"
+      "vital"
     ];
 
   environment.systemPackages = with pkgs; [
     cloudflare-warp
     obsidian
+    vital
   ];
 }

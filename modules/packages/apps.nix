@@ -15,9 +15,10 @@
     # Editing
     kdePackages.kdenlive
     video-trimmer
-    tenacity
     rawtherapee
     krita
+    tenacity
+    openutau
 
     # Utilities
     chipass
