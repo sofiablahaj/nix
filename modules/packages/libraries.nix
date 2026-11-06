@@ -6,6 +6,7 @@
     sassc
     usbutils
     lz4
+    unrar-free
     jdk25
   ];
 }
