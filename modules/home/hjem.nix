@@ -5,9 +5,14 @@
     clobberByDefault = true;
     users = {
       sofia = {
-        user = "sofia";
-        directory = "/home/sofia";
-        files.".config/fish/config.fish".source = ../../dotfiles/config.fish;
+        #user = "sofia";
+        #directory = "/home/sofia";
+        files = {
+
+        };
+        xdg.config.files = {
+          "fish/config.fish".source = ../../dotfiles/config.fish;
+        };
       };
       school = {
         user = "school";

@@ -30,6 +30,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hjem-impure = {
+      url = "github:Rexcrazy804/hjem-impure";
+      inputs.nixpkgs.follows = "";
+      inputs.hjem.follows = "";
+    };
+
     helium = {
       url = "github:amaanq/helium-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -48,6 +54,7 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     import-tree.url = "github:denful/import-tree/6fcfa909614de6dd6c712db8229b8c0261791e39"; # Old commit without den bloat
     ableton-linux.url = "github:shibco/ableton-linux";
+    serpantinum.url = "github:ilyamiro/serpantinum";
   };
 
   outputs =
@@ -62,6 +69,7 @@
             inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
             inputs.hjem.nixosModules.default
             inputs.nixos-core.nixosModules.default
+            inputs.serpantinum.nixosModules.default
             { system.nixos-core.enable = true; }
             { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
           ];
