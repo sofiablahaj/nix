@@ -50,12 +50,6 @@
 
     # Visual
     darkly
-    qt6Packages.qtstyleplugin-kvantum
-    catppuccin-kvantum
-    (pkgs.catppuccin-kvantum.override {
-      variant = "mocha";
-      accent = "mauve";
-    })
 
     # Chat
     equibop
