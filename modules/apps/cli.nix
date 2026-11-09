@@ -32,6 +32,7 @@
     ollama-rocm
     popsicle
     sshfs
+    package-version-server
 
     # Nix
     nix-output-monitor
