@@ -4,7 +4,10 @@
   services.xserver.enable = true;
 
   services.displayManager.plasma-login-manager.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  services.desktopManager.plasma6 = {
+    enable = true;
+    enableQt5Integration = false;
+  };
 
   #qt.platformTheme = "plasma";
 
@@ -14,6 +17,9 @@
     #union
     #breeze
     plasma-welcome
+    elisa
+    kate
+    plasma-systemmonitor
   ];
 
   environment.systemPackages = [
@@ -27,4 +33,5 @@
   programs.kde-pim.enable = true;
   programs.kdeconnect.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
+  services.orca.enable = false;
 }
