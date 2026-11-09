@@ -3,10 +3,14 @@
 
   nixConfig = {
     extra-substituters = [
-      #"https://noctalia.cachix.org" # Noctalia shell binary cache
-      "https://cache.puppygirls.net/main" # My friend's cache
-      #"https://attic.xuyh0120.win/lantian" # CachyOS kernel cache
-      "https://cache.xinux.uz" # Alternative kernel binary cache since lantian server is consistently down
+      # Noctalia shell binary cache
+      #"https://noctalia.cachix.org"
+      # My friend's cache
+      "https://cache.puppygirls.net/main"
+      # CachyOS kernel cache
+      "https://attic.xuyh0120.win/lantian"
+      # Alternative kernel binary cache since lantian server is consistently down
+      "https://cache.xinux.uz"
     ];
     extra-trusted-public-keys = [
       #"noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
@@ -38,6 +42,7 @@
 
     iwqt.url = "path:packages/iwqt";
 
+    nixos-core.url = "github:manic-systems/nixos-core";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
@@ -56,6 +61,8 @@
 
             inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
             inputs.hjem.nixosModules.default
+            inputs.nixos-core.nixosModules.default
+            { system.nixos-core.enable = true; }
             { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
           ];
         };
