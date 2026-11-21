@@ -1,4 +1,4 @@
-{ }:
+{ ... }:
 
 {
   hjem.users.sofia.xdg.config.files."hypr/hyprland.lua".text = /* lua */ ''
