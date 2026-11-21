@@ -48,6 +48,12 @@
 
     iwd-nix = {
       url = "gitlab:sofiablahaj/iwd-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    inputs.bootvine = {
+      url = "git+https://codeberg.org/wvhulle/bootvine";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nixos-core.url = "github:manic-systems/nixos-core";
@@ -71,6 +77,7 @@
           inputs.nixos-core.nixosModules.default
           inputs.serpantinum.nixosModules.default
           inputs.iwd-nix.nixosModules.default
+          inputs.bootvine.nixosModules.default
           { system.nixos-core.enable = true; }
           { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
         ];
