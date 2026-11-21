@@ -46,7 +46,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    iwqt.url = "path:packages/iwqt";
+    iwd-nix = {
+      url = "gitlab:sofiablahaj/iwd-nix";
+    };
 
     nixos-core.url = "github:manic-systems/nixos-core";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
@@ -57,23 +59,22 @@
     serpantinum.url = "github:ilyamiro/serpantinum";
   };
 
-  outputs =
-    inputs@{ ... }:
-    {
-      nixosConfigurations = {
-        thinkpad = inputs.nixpkgs.lib.nixosSystem {
-          specialArgs = { inherit inputs; };
-          modules = [
-            ./hosts/thinkpad/config.nix
+  outputs = inputs: {
+    nixosConfigurations = {
+      thinkpad = inputs.nixpkgs.lib.nixosSystem {
+        specialArgs = { inherit inputs; };
+        modules = [
+          ./hosts/thinkpad/config.nix
 
-            inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
-            inputs.hjem.nixosModules.default
-            inputs.nixos-core.nixosModules.default
-            inputs.serpantinum.nixosModules.default
-            { system.nixos-core.enable = true; }
-            { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
-          ];
-        };
+          inputs.nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
+          inputs.hjem.nixosModules.default
+          inputs.nixos-core.nixosModules.default
+          inputs.serpantinum.nixosModules.default
+          inputs.iwd-nix.nixosModules.default
+          { system.nixos-core.enable = true; }
+          { nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ]; }
+        ];
       };
     };
+  };
 }
