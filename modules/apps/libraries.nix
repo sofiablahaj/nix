@@ -8,5 +8,6 @@
     lz4
     unrar-free
     jdk25
+    libjxl
   ];
 }
