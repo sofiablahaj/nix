@@ -1,7 +1,7 @@
 # My NixOS config
 Simple and easy-to-maintain NixOS configuration that I use on all of my devices, using flakes and hjem.
 
-![My KDE desktop setup](./kde-catppuccin.webp)
+![My KDE desktop setup](./assets/kde-catppuccin.webp)
 Rice not included (yet)
 
 ## ⚡️ Performance
@@ -23,7 +23,7 @@ Uses iwd with systemd instead of NetworkManager, which can establish a connectio
 ## 🏡 Simple
 A basic, easy-to-maintain config
 
-- hjem: Config files written in the original language, rather than often poorly-documented Home Manager options
+- hjem: Config files written in the original language, rather than often poorly-documented Home Manager options [(example of poor HM experience)](https://gitlab.com/sofiablahaj/nix/-/blob/42c10c95a810d8120b49f43adc5e2ef261a28bf6/modules/system/desktop/wm/wms/sway.nix#L82)
 - hjem-impure: No system rebuild required for dotfile updates
 - Just Flakes: No complex abstractions or frameworks like flake-parts or denful
 - import-tree: No tracking down where imports came from
