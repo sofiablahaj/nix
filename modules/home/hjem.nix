@@ -5,11 +5,11 @@
     clobberByDefault = true;
     users = {
       sofia = {
-        #user = "sofia";
-        #directory = "/home/sofia";
-        files = {
-
-        };
+        enable = true;
+        user = "sofia";
+        directory = "/home/sofia";
+        #files = {
+        #};
         xdg.config.files = {
           "fish/config.fish".source = ../../dotfiles/config.fish;
         };
@@ -21,6 +21,7 @@
       ava = {
         user = "ava";
         directory = "/home/ava";
+        enable = false;
       };
     };
   };
