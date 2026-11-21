@@ -1,6 +1,9 @@
 { ... }:
 
 {
+  imports = [
+    ../../dotfiles/hyprland.nix
+  ];
   hjem = {
     clobberByDefault = true;
     users = {
