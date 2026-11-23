@@ -40,7 +40,7 @@
     -- Or execute your favorite apps at launch like this:
     --
     hl.on("hyprland.start", function ()
-      hl.exec_cmd("iwqt")
+      -- hl.exec_cmd("iwqt")
       hl.exec_cmd("ksecretd")
       hl.exec_cmd("kwalletd6")
       hl.exec_cmd("fcitx5")
