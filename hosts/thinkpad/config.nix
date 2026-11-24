@@ -4,14 +4,8 @@
   imports = [
     ./hardware.nix
     (inputs.import-tree ../../modules)
+    (inputs.import-tree ../../dotfiles)
   ];
-
-  #services.thermald = {
-  #  enable = true;
-  #extraOptions = [
-  #  "--ignore-cpuid-check"
-  #];
-  #};
 
   boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-zen4;
   #boot.kernelPackages = pkgs.linuxPackages_latest;
