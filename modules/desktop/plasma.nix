@@ -1,8 +1,8 @@
-{ inputs, pkgs, lib, ... }:
+{ inputs, pkgs, ... }:
 
 {
   services.xserver.enable = false;
-  programs.xwayland.enable = lib.mkForce false;
+  #programs.xwayland.enable = lib.mkForce false;
 
   services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6 = {
@@ -29,8 +29,8 @@
 
   environment.systemPackages = with pkgs.kdePackages; [
     inputs.kwin-effects-forceblur.packages.${pkgs.system}.default
-    kaccounts-providers
-    kaccounts-integration
+    #kaccounts-providers
+    #kaccounts-integration
     kcolorchooser
     plasma-sdk
   ];
