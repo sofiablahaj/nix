@@ -18,7 +18,6 @@
     qdirstat
     ollama-rocm
     popsicle
-    sshfs
     package-version-server
     cloudflare-warp # UNFREE
     obsidian # UNFREE

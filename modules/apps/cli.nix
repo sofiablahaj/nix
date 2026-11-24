@@ -25,8 +25,7 @@
     fish
     bat
     zellij
-
-    # Common utilities
+    sshfs
 
     # Nix
     nix-output-monitor
@@ -47,6 +46,12 @@
     atuin = {
       enable = true;
       enableFishIntegration = true;
+    };
+    nh = {
+      enable = true;
+      clean.enable = true;
+      clean.extraArgs = "--keep-since 4d --keep 3";
+      flake = "../";
     };
   };
 }
