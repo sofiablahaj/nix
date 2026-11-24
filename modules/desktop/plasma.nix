@@ -2,7 +2,7 @@
 
 {
   services.xserver.enable = false;
-  #programs.xwayland.enable = lib.mkForce false;
+  programs.xwayland.enable = true;
 
   services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6 = {
@@ -24,18 +24,21 @@
     khelpcenter
     krdc
     plasma-browser-integration
-    kwin-x11
+    #kwin-x11
   ];
 
   environment.systemPackages = with pkgs.kdePackages; [
     inputs.kwin-effects-forceblur.packages.${pkgs.system}.default
-    #kaccounts-providers
-    #kaccounts-integration
+    kaccounts-providers
+    kaccounts-integration
     kcolorchooser
     plasma-sdk
+    korganizer
+    kdepim-addons
+    akonadi-calendar
   ];
 
-  programs.kde-pim.enable = false;
+  programs.kde-pim.enable = true;
   programs.kdeconnect.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   services.orca.enable = false;
