@@ -44,9 +44,6 @@
       hl.exec_cmd("ksecretd")
       hl.exec_cmd("kwalletd6")
       hl.exec_cmd("fcitx5")
-      hl.exec_cmd("wl-paste --type text --watch cliphist store")
-      hl.exec_cmd("wl-paste --type image --watch cliphist store")
-      hl.exec_cmd("serpantinumd start")
     end)
 
 
@@ -355,13 +352,6 @@
         move  = "20 monitor_h-120",
         float = true,
     })
-
-    -- Serpantium
-    for i = 1, 10 do
-      hl.bind("SUPER + " .. (i % 10), hl.dsp.exec_cmd("serpantinum msg workspace " .. i))
-      hl.bind("SUPER + SHIFT + " .. (i % 10), hl.dsp.exec_cmd("serpantinum msg workspace " .. i .. " move"))
-    end
-
 
 
 
