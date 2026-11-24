@@ -1,12 +1,6 @@
 { pkgs, lib, ... }:
 
 {
-  nixpkgs.config.allowUnfreePredicate = pkg:
-  builtins.elem (lib.getName pkg) [
-    "steam"
-    "steam-unwrapped"
-  ];
-
   environment.systemPackages = with pkgs; [
     steam-devices-udev-rules
     steamtinkerlaunch

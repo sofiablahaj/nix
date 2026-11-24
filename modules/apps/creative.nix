@@ -15,5 +15,6 @@
     # Audio and music
     tenacity
     openutau
+    vital # UNFREE ?
   ];
 }

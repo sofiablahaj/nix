@@ -20,6 +20,8 @@
     popsicle
     sshfs
     package-version-server
+    cloudflare-warp # UNFREE
+    obsidian # UNFREE
 
     # Media streaming
     #gpu-screen-recorder
