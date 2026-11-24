@@ -4,7 +4,7 @@
   networking.hostName = "thinkpad";
 
   imports = [
-    ./hardware.nix
+    (inputs.import-tree ./.)
     (inputs.import-tree ../../modules)
     (inputs.import-tree ../../dotfiles)
   ];
