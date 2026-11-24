@@ -16,7 +16,7 @@
     discover
     konsole
     #union
-    breeze
+    #breeze
     plasma-welcome
     elisa
     kate
