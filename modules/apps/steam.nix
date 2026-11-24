@@ -9,7 +9,7 @@
   programs.steam = {
     enable = true;
     protontricks.enable = true;
-    extest.enable = true;
+    #extest.enable = true;
 
     extraCompatPackages = with pkgs; [
       dwproton-bin
