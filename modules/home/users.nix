@@ -4,7 +4,7 @@
   users.mutableUsers = false;
 
   users.users.root = {
-    hashedPasswordFile = "/home/sofia/.nix-secrets/root.password";
+    hashedPasswordFile = "!";
   };
   users.users.sofia = {
     isNormalUser = true;

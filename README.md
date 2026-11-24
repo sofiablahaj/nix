@@ -19,6 +19,7 @@ Uses iwd with systemd instead of NetworkManager, which can establish a connectio
 ## 🛡️ Security
 - Apparmor
 - Firewalld with nftables backend
+- No root login
 
 ## 🏡 Simple
 A basic, easy-to-maintain config
