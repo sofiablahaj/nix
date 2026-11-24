@@ -33,6 +33,7 @@
     distroshelf
     qpwgraph
     rustdesk-flutter
+    qdirstat
 
     # Programming
     inputs.nixpkgs-unstable.legacyPackages.${system}.vscodium
