@@ -10,7 +10,4 @@
       "cloudflare-warp"
       "vital"
     ];
-
-  environment.systemPackages = with pkgs; [
-  ];
 }
