@@ -31,5 +31,4 @@ if status is-interactive
   alias b='bat --paging=never --theme-dark=Catppuccin\ Mocha'
   alias comp='clang++ -Weverything main.cpp -o main; ./main'
   alias net-reset='sudo systemctl restart iwd systemd-networkd systemd-resolved'
-  alias del-qml-cache='bash -c find ${XDG_CACHE_HOME:-$HOME/.cache}/**/qmlcache -type f -delete'
 end
