@@ -14,5 +14,5 @@
   boot.kernelParams = [ "rcutree.enable_rcu_lazy=1" ]; # Kernel setting to improve battery life in exchange for less performance
 
   # Before changing this value read the documentation for this option
-  stdenv.hostPlatform.system.stateVersion = "26.05";
+  system.stateVersion = "26.05";
 }
