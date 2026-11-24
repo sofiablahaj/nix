@@ -1,7 +1,7 @@
 { pkgs, inputs, ... }:
 
 {
-  networking.hostName = "thinkpad";
+  networking.hostName = "nixos-pc";
 
   imports = [
     ./hardware.nix
