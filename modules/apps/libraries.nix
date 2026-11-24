@@ -9,5 +9,7 @@
     unrar-free
     jdk25
     libjxl
+    python3
+    ffmpeg
   ];
 }

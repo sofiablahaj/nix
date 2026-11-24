@@ -6,9 +6,7 @@
   services.flatpak = {
     enable = true;
     packages = [
-      "org.gimp.GIMP"
       "org.turbowarp.TurboWarp"
-      #"com.valvesoftware.Steam"
       "org.zotero.Zotero"
       "org.signal.Signal"
       "com.dec05eba.gpu_screen_recorder"

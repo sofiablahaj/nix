@@ -27,12 +27,6 @@
     zellij
 
     # Common utilities
-    python3
-    ffmpeg
-    ollama-rocm
-    popsicle
-    sshfs
-    package-version-server
 
     # Nix
     nix-output-monitor
@@ -49,4 +43,10 @@
     impala
     btop
   ];
+  programs = {
+    atuin = {
+      enable = true;
+      enableFishIntegration = true;
+    };
+  };
 }

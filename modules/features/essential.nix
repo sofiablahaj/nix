@@ -16,14 +16,15 @@
     "/share/xdg-desktop-portal"
   ];
 
+  # Nix
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
+
   # Miscellaneous
   programs.fish.enable = true;
   services.flatpak.enable = true;
   xdg.portal.enable = true;
-  virtualisation.podman = {
-    enable = true;
-    dockerCompat = true;
-    defaultNetwork.settings.dns_enabled = true;
-  };
   #environment.etc."nixos".source = /home/sofia/nix;
 }
