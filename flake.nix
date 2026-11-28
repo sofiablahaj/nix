@@ -56,6 +56,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    material-decoration.url = "path:packages/material-decoration";
     nixos-core.url = "github:manic-systems/nixos-core";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
