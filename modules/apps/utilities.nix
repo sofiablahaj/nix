@@ -23,13 +23,13 @@
     obsidian # UNFREE
 
     # Media streaming
-    #gpu-screen-recorder
-    #gpu-screen-recorder-gtk
-    #gpu-screen-recorder-ui
     mpv
     yt-dlp
     mpc-qt
     #ytmdesktop
     #splayer
   ];
+  programs = {
+    gpu-screen-recorder.enable = true;
+  };
 }
