@@ -2,7 +2,8 @@
 
 {
   environment.systemPackages = with pkgs; [
-    equibop
-    telegram-desktop
+    equibop # ELECTRON
+    signal-desktop # ELECTRON
+    #telegram-desktop
   ];
 }
