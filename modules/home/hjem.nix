@@ -1,9 +1,6 @@
 { ... }:
 
 {
-  imports = [
-    ../../dotfiles/hyprland.nix
-  ];
   hjem = {
     clobberByDefault = true;
     users = {
@@ -11,8 +8,6 @@
         enable = true;
         user = "sofia";
         directory = "/home/sofia";
-        #files = {
-        #};
         xdg.config.files = {
           "fish/config.fish".source = ../../dotfiles/config.fish;
         };
